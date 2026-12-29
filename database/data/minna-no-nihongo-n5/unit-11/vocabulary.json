@@ -1,0 +1,408 @@
+[
+  {
+    "word": "かかります",
+    "meaning": "mất (thời gian, tiền bạc: 時間/お金がかかる)",
+    "reading": "かかります",
+    "sinoVietnamese": "",
+    "example": "ここから羽田空港までリムジンバスで約40分かかります。 (Từ đây đi xe buýt chuyên tuyến ra sân bay Haneda mất khoảng 40 phút.)"
+  },
+  {
+    "word": "日本にいます",
+    "meaning": "ở Nhật Bản, lưu trú tại Nhật",
+    "reading": "[にほんにいます]",
+    "sinoVietnamese": "NHẬT BẢN",
+    "example": "日本の大学で専門技術を学ぶため、昨年の春からずっと日本にいます。 (Để học kỹ thuật chuyên ngành tại một trường đại học Nhật Bản, tôi đã ở Nhật suốt từ mùa xuân năm ngoái.)"
+  },
+  {
+    "word": "一つ",
+    "meaning": "1 cái, 1 chiếc (đếm đồ vật chung)",
+    "reading": "ひとつ",
+    "sinoVietnamese": "NHẤT",
+    "example": "パン屋さんで焼きたての美味しそうなクロワッサンを一つ買いました。 (Tại tiệm bánh mì, tôi đã mua một chiếc bánh sừng bò trông rất ngon mắt.)"
+  },
+  {
+    "word": "二つ",
+    "meaning": "hai cái, hai chiếc (vật chung)",
+    "reading": "ふたつ",
+    "sinoVietnamese": "NHỊ",
+    "example": "パン屋で美味しいクロワッサンを二つ買いました。(Tôi đã mua hai chiếc bánh sừng bò thơm ngon ở tiệm bánh.)"
+  },
+  {
+    "word": "三つ",
+    "meaning": "ba cái, ba chiếc (vật chung)",
+    "reading": "みっつ",
+    "sinoVietnamese": "TAM",
+    "example": "テーブルの上にリンゴが三つ置いてあります。(Ở trên bàn có đặt ba quả táo.)"
+  },
+  {
+    "word": "四つ",
+    "meaning": "4 cái, 4 chiếc (đồ vật chung)",
+    "reading": "よっつ",
+    "sinoVietnamese": "TỨ",
+    "example": "お茶菓子として、お皿の上に季節の和菓子を四つ並べました。 (Để làm bánh ăn kèm khi uống trà, tôi đã bày bốn chiếc bánh wagashi theo mùa lên đĩa.)"
+  },
+  {
+    "word": "五つ",
+    "meaning": "năm cái, năm chiếc (vật chung)",
+    "reading": "いつつ",
+    "sinoVietnamese": "NGŨ",
+    "example": "お土産に美味しいお菓子を五つ買いました。(Tôi đã mua năm chiếc bánh kẹo ngon để làm quà lưu niệm.)"
+  },
+  {
+    "word": "六つ",
+    "meaning": "6 cái, 6 chiếc (đồ vật chung)",
+    "reading": "むっつ",
+    "sinoVietnamese": "LỤC",
+    "example": "家族みんなで食べるために、パン屋で焼きたてのクロワッサンを六つ買いました。 (Để cả nhà cùng ăn, tôi đã mua sáu chiếc bánh sừng bò mới ra lò ở tiệm bánh.)"
+  },
+  {
+    "word": "七つ",
+    "meaning": "bảy cái, bảy chiếc (vật chung)",
+    "reading": "ななつ",
+    "sinoVietnamese": "THẤT",
+    "example": "お皿の上にみかんが七つ並んでいます。(Trên đĩa có bày bảy quả quýt.)"
+  },
+  {
+    "word": "八つ",
+    "meaning": "tám",
+    "reading": "やっつ",
+    "sinoVietnamese": "BÁT",
+    "example": "健康を維持するために、欠かさず八つことにしています。 (Để duy trì sức khỏe của mình, tôi không ngừng làm tám việc.)"
+  },
+  {
+    "word": "九つ",
+    "meaning": "chín cái, chín chiếc (vật chung)",
+    "reading": "ここのつ",
+    "sinoVietnamese": "CỬU",
+    "example": "箱の中にチョコレートが九つ入っています。(Trong hộp có chín viên kẹo sô-cô-la.)"
+  },
+  {
+    "word": "とお",
+    "meaning": "10 cái, 10 chiếc (đồ vật chung)",
+    "reading": "とお",
+    "sinoVietnamese": "",
+    "example": "このカゴには、もぎたての新鮮なミカンがちょうどとお入っています。 (Trong chiếc giỏ này chứa vừa đúng mười quả quýt tươi mới hái.)"
+  },
+  {
+    "word": "いくつ",
+    "meaning": "bao nhiêu cái, mấy cái; mấy tuổi",
+    "reading": "いくつ",
+    "sinoVietnamese": "",
+    "example": "「卵はいくつ要りますか」「三つください」。(\"Cần bao nhiêu quả trứng?\" \"Cho tôi ba quả\".)"
+  },
+  {
+    "word": "一人",
+    "meaning": "1 người, một mình",
+    "reading": "ひとり",
+    "sinoVietnamese": "NHẤT NHÂN",
+    "example": "休日に一人で静かな美術館を訪れてゆっくり絵画を鑑賞しました。 (Vào ngày nghỉ, tôi một mình ghé thăm bảo tàng mỹ thuật yên tĩnh ngắm tranh.)"
+  },
+  {
+    "word": "二人",
+    "meaning": "2 người",
+    "reading": "ふたり",
+    "sinoVietnamese": "NHỊ NHÂN",
+    "example": "親友と二人で夜景の見える素敵なレストランへ食事に行きました。 (Tôi cùng người bạn thân hai đứa đi ăn tại nhà hàng ngắm cảnh đêm tuyệt đẹp.)"
+  },
+  {
+    "word": "～だい",
+    "meaning": "～ chiếc, cái (đơn vị đếm máy móc, xe cộ)",
+    "reading": "～だい",
+    "sinoVietnamese": "",
+    "example": "会社の広い敷地の駐車場には、社用車が十台以上停まっています。 (Tại bãi đỗ xe trong khuôn viên rộng của công ty có hơn mười chiếc xe công vụ đang đậu.)"
+  },
+  {
+    "word": "～枚",
+    "meaning": "tờ, chiếc, lá (đơn vị đếm vật mỏng)",
+    "reading": "～まい",
+    "sinoVietnamese": "MAI",
+    "example": "郵便局で切手を二枚買って封筒に貼りました。(Tôi mua hai tờ tem ở bưu điện rồi dán lên phong bì.)"
+  },
+  {
+    "word": "～かい",
+    "meaning": "～ lần (đơn vị đếm số lần)",
+    "reading": "～かい",
+    "sinoVietnamese": "",
+    "example": "一日に何回も石鹸で手を洗って、感染症の予防を徹底しています。 (Một ngày tôi rửa tay bằng xà phòng nhiều lần để triệt để phòng ngừa các bệnh truyền nhiễm.)"
+  },
+  {
+    "word": "りんご",
+    "meaning": "táo",
+    "reading": "りんご",
+    "sinoVietnamese": "",
+    "example": "八百屋さんで真っ赤に熟した甘いりんごを3個買いました。 (Tại sạp hoa quả tôi mua 3 quả táo chín đỏ ngọt lịm.)"
+  },
+  {
+    "word": "みかん",
+    "meaning": "cam quýt",
+    "reading": "みかん",
+    "sinoVietnamese": "",
+    "example": "冬の寒い日にこたつに入ってみかんを食べました。 (Ngày đông lạnh giá, tôi ngồi sưởi bàn kotatsu và bóc quýt ăn.)"
+  },
+  {
+    "word": "サンドイッチ",
+    "meaning": "bánh sandwich",
+    "reading": "サンドイッチ",
+    "sinoVietnamese": "",
+    "example": "駅の売店でタマゴとハムのサンドイッチを買いました。 (Tại sạp bán hàng ở ga, tôi mua chiếc bánh mì kẹp trứng và giăm bông.)"
+  },
+  {
+    "word": "カレー(ライス)",
+    "meaning": "cà ri",
+    "reading": "カレー(ライス)",
+    "sinoVietnamese": "",
+    "example": "家庭で作ったスパイスの効いたカレーライスを食べました。 (Tôi ăn đĩa cơm cà ri thơm nồng gia vị tự nấu tại nhà.)"
+  },
+  {
+    "word": "アイスクリーム",
+    "meaning": "kem",
+    "reading": "アイスクリーム",
+    "sinoVietnamese": "",
+    "example": "暑い夏の午後に冷たいバニラアイスクリームを食べました。 (Chiều hè nóng nực, tôi thưởng thức que kem vani mát lạnh.)"
+  },
+  {
+    "word": "切手",
+    "meaning": "tem thư",
+    "reading": "きって",
+    "sinoVietnamese": "THIẾT THỦ",
+    "example": "封筒の右上に綺麗な記念切手を一枚貼りました。 (Tôi dán một chiếc tem kỷ niệm đẹp lên góc phong bì thư.)"
+  },
+  {
+    "word": "葉書",
+    "meaning": "bưu thiếp, bưu ảnh",
+    "reading": "はがき",
+    "sinoVietnamese": "DIỆP THƯ",
+    "example": "旅先から友達へ綺麗な景色が印刷された葉書を送りました。(Từ nơi du lịch tôi đã gửi tấm bưu thiếp in phong cảnh đẹp cho bạn mình.)"
+  },
+  {
+    "word": "封筒",
+    "meaning": "chiếc phong bì",
+    "reading": "ふうとう",
+    "sinoVietnamese": "PHONG ĐỒNG",
+    "example": "願書の書類を折り曲げずに大きな白い封筒に入れました。 (Tôi bỏ hồ sơ đăng ký vào chiếc phong bì lớn màu trắng không gập lại.)"
+  },
+  {
+    "word": "速達",
+    "meaning": "thư hỏa tốc, chuyển phát nhanh",
+    "reading": "そくたつ",
+    "sinoVietnamese": "TỐC ĐẠT",
+    "example": "大事な手紙を速達で送ると翌朝には届きます。(Gửi bức thư quan trọng bằng thư hỏa tốc thì sáng hôm sau sẽ tới nơi.)"
+  },
+  {
+    "word": "書留",
+    "meaning": "thư đã đăng ký",
+    "reading": "かきとめ",
+    "sinoVietnamese": "THƯ LƯU",
+    "example": "パスポートの更新書類を郵便局から書留で郵送しました。 (Tôi gửi hồ sơ làm lại hộ chiếu qua đường bưu điện bằng thư bảo đảm.)"
+  },
+  {
+    "word": "エアメール",
+    "meaning": "đường hàng không",
+    "reading": "エアメール",
+    "sinoVietnamese": "",
+    "example": "海外のペンパルから航空便のエアメールが届きました。 (Tôi nhận được bức thư hàng không gửi từ người bạn qua thư ở nước ngoài.)"
+  },
+  {
+    "word": "船便",
+    "meaning": "thư đường biển",
+    "reading": "ふなびん",
+    "sinoVietnamese": "THUYỀN TIỆN",
+    "example": "環境のために、休日はできるだけ船便で移動しています。 (Vì lợi ích môi trường, tôi đi du lịch bằng đường biển nhiều nhất có thể vào những ngày nghỉ.)"
+  },
+  {
+    "word": "両親",
+    "meaning": "cha mẹ",
+    "reading": "りょうしん",
+    "sinoVietnamese": "LƯỠNG THÂN",
+    "example": "両親の笑顔を見ると、とても元気が出ます。 (Nhìn thấy nụ cười trên khuôn mặt của bố mẹ, tôi thực sự vui mừng.)"
+  },
+  {
+    "word": "兄弟",
+    "meaning": "anh chị em",
+    "reading": "きょうだい",
+    "sinoVietnamese": "HUYNH ĐỆ",
+    "example": "誕生日に兄弟へ感謝の気持ちを込めて手紙を書きました。 (Tôi đã viết một lá thư cho anh trai tôi vào ngày sinh nhật của anh ấy để bày tỏ lòng biết ơn của tôi.)"
+  },
+  {
+    "word": "兄",
+    "meaning": "anh trai (của mình)",
+    "reading": "あに",
+    "sinoVietnamese": "HUYNH",
+    "example": "私の兄は会社員で、東京で働いています。(Anh trai tôi là nhân viên công ty, đang làm việc ở Tokyo.)"
+  },
+  {
+    "word": "お兄さん",
+    "meaning": "anh trai (của người khác)",
+    "reading": "おにいさん",
+    "sinoVietnamese": "HUYNH",
+    "example": "お兄さんとよく電話で最近の出来事について話します。 (Tôi thường nói chuyện với anh trai tôi qua điện thoại về những sự kiện gần đây.)"
+  },
+  {
+    "word": "姉",
+    "meaning": "chị gái",
+    "reading": "あね",
+    "sinoVietnamese": "TỶ",
+    "example": "休日は姉と一緒に美味しいご飯を食べに行きます。 (Vào những ngày nghỉ, tôi đi ăn đồ ăn ngon cùng chị gái.)"
+  },
+  {
+    "word": "お姉さん",
+    "meaning": "chị gái (của người khác)",
+    "reading": "おねえさん",
+    "sinoVietnamese": "TỶ",
+    "example": "休日はお姉さんと一緒に美味しいご飯を食べに行きます。 (Vào những ngày nghỉ, tôi ra ngoài ăn đồ ăn ngon cùng chị gái.)"
+  },
+  {
+    "word": "弟",
+    "meaning": "em trai",
+    "reading": "おとうと",
+    "sinoVietnamese": "ĐỆ",
+    "example": "弟はいつも優しくて、私のことを応援してくれます。 (Em trai tôi luôn tốt bụng và ủng hộ tôi.)"
+  },
+  {
+    "word": "弟さん",
+    "meaning": "em trai (của người khác)",
+    "reading": "おとうとさん",
+    "sinoVietnamese": "ĐỆ",
+    "example": "弟さんが健康で幸せに暮らせることをいつも願っています。 (Tôi luôn mong em trai tôi sẽ khỏe mạnh và hạnh phúc.)"
+  },
+  {
+    "word": "妹",
+    "meaning": "em gái",
+    "reading": "いもうと",
+    "sinoVietnamese": "MUỘI",
+    "example": "妹は絵を描くのがとても上手で、美術のコンクールで入賞しました。 (Em gái tôi vẽ tranh rất đẹp và đã đoạt giải trong cuộc thi mỹ thuật.)"
+  },
+  {
+    "word": "妹さん",
+    "meaning": "em gái (của người khác)",
+    "reading": "いもうとさん",
+    "sinoVietnamese": "MUỘI",
+    "example": "誕生日に妹さんへ感謝の気持ちを込めて手紙を書きました。 (Tôi đã viết một lá thư cho em gái tôi vào ngày sinh nhật của cô ấy để bày tỏ lòng biết ơn của mình.)"
+  },
+  {
+    "word": "外国",
+    "meaning": "nước ngoài",
+    "reading": "がいこく",
+    "sinoVietnamese": "NGOẠI QUỐC",
+    "example": "一度は歴史のある有名な外国に行ってみたいです。 (Tôi muốn đến một đất nước xa lạ nổi tiếng có lịch sử ít nhất một lần.)"
+  },
+  {
+    "word": "～時間",
+    "meaning": "～ tiếng đồng hồ (khoảng thời gian)",
+    "reading": "～じかん",
+    "sinoVietnamese": "THỜI GIAN",
+    "example": "毎日二時間日本語を熱心に勉強しています。(Mỗi ngày tôi đều chăm chỉ học tiếng Nhật suốt hai tiếng đồng hồ.)"
+  },
+  {
+    "word": "～週間",
+    "meaning": "～ tuần lễ",
+    "reading": "～しゅうかん",
+    "sinoVietnamese": "CHU GIAN",
+    "example": "二週間の夏休みを利用して北海道へ旅行しました。(Tôi tận dụng kỳ nghỉ hè hai tuần lễ để đi du lịch Hokkaido.)"
+  },
+  {
+    "word": "～か月",
+    "meaning": "～ tháng (khoảng thời gian)",
+    "reading": "～かげつ",
+    "sinoVietnamese": "NGUYỆT",
+    "example": "日本に来てから三か月が経ちました。(Kể từ khi tôi đến Nhật Bản đã trôi qua ba tháng.)"
+  },
+  {
+    "word": "～年",
+    "meaning": "～ năm (khoảng thời gian, năm thứ)",
+    "reading": "～ねん",
+    "sinoVietnamese": "NIÊN",
+    "example": "日本に来てから三年の年月が経ちました。(Kể từ khi tôi đến Nhật Bản đã ba năm trôi qua.)"
+  },
+  {
+    "word": "～ぐらい",
+    "meaning": "khoảng chừng ～ (chỉ số lượng/thời gian ước lượng)",
+    "reading": "～ぐらい",
+    "sinoVietnamese": "",
+    "example": "ここから最寄りの駅までは、徒歩で十五分ぐらいかかります。 (Từ đây ra nhà ga gần nhất mất khoảng chừng mười lăm phút đi bộ.)"
+  },
+  {
+    "word": "どのくらい",
+    "meaning": "khoảng bao lâu / khoảng bao nhiêu",
+    "reading": "どのくらい",
+    "sinoVietnamese": "",
+    "example": "「東京から大阪まで、新幹線でどのくらい時間がかかりますか。」「約2時間半です。」 (\"Từ Tokyo đến Osaka đi tàu Shinkansen mất khoảng bao lâu?\" \"Khoảng 2 tiếng rưỡi ạ.\")"
+  },
+  {
+    "word": "全部で",
+    "meaning": "tổng cộng, tất cả gồm có",
+    "reading": "ぜんぶで",
+    "sinoVietnamese": "TOÀN BỘ",
+    "example": "「文房具をいろいろ買いましたが、全部でいくらになりますか。」「三千円です。」 (\"Tôi đã mua nhiều món văn phòng phẩm, tất cả hết bao nhiêu tiền ạ?\" \"Dạ ba nghìn yên ạ.\")"
+  },
+  {
+    "word": "みんな",
+    "meaning": "mọi người, tất cả các bạn",
+    "reading": "みんな",
+    "sinoVietnamese": "",
+    "example": "クラスのみんなで協力して、文化祭の模擬店を大成功に導いた。 (Tất cả các bạn trong lớp đã cùng nhau chung sức đưa gian hàng lễ hội văn hóa thành công rực rỡ.)"
+  },
+  {
+    "word": "～だけ",
+    "meaning": "chỉ ～ (chỉ số lượng giới hạn, không có thêm)",
+    "reading": "～だけ",
+    "sinoVietnamese": "",
+    "example": "今日は次の予定が迫っていますので、5分だけお話しできます。 (Hôm nay tôi sắp đến giờ hẹn tiếp theo rồi nên chỉ có thể nói chuyện trong 5 phút thôi.)"
+  },
+  {
+    "word": "いらっしゃいませ",
+    "meaning": "kính chào quý khách (lời chào khách của nhân viên nhà hàng, cửa hiệu)",
+    "reading": "いらっしゃいませ",
+    "sinoVietnamese": "",
+    "example": "洋服店に入ると、店員さんが「いらっしゃいませ」と明るい笑顔で迎えてくれた。 (Vừa bước vào cửa hàng quần áo, nhân viên liền tươi cười đon đả chào: \"Kính chào quý khách!\")"
+  },
+  {
+    "word": "いいお天気ですね",
+    "meaning": "thời tiết đẹp nhỉ (lời chào xã giao)",
+    "reading": "いいおてんきですね",
+    "sinoVietnamese": "THIÊN KHÍ",
+    "example": "ご近所さんに「いいお天気ですね」と笑顔で挨拶しました。(Tôi tươi cười chào người hàng xóm: \"Hôm nay thời tiết đẹp nhỉ\".)"
+  },
+  {
+    "word": "お出かけですか",
+    "meaning": "bạn đang đi ra ngoài đấy à? (lời chào hỏi thân tình khi gặp hàng xóm)",
+    "reading": "おでかけですか",
+    "sinoVietnamese": "XUẤT",
+    "example": "アパートの前で大家さんに「お出かけですか」と声をかけられ、「ええ、買い物へ」と答えた。 (Trước khu căn hộ, được chủ nhà hỏi \"Cháu đi ra ngoài đấy à\", tôi đáp \"Vâng, cháu đi chợ chút ạ\".)"
+  },
+  {
+    "word": "ちょっと ～まで",
+    "meaning": "tôi ra ～ một lát",
+    "reading": "ちょっと ～まで",
+    "sinoVietnamese": "",
+    "example": "使いやすいちょっと ～までのおかげで、毎日の生活がとても快適になりました。 (Nhờ sự dễ sử dụng, cuộc sống hàng ngày của tôi đã trở nên thoải mái hơn rất nhiều.)"
+  },
+  {
+    "word": "いってらっしゃい",
+    "meaning": "anh/chị đi nhé, đi cẩn thận nhé",
+    "reading": "いってらっしゃい",
+    "sinoVietnamese": "",
+    "example": "出かける子どもに「気をつけて、いってらっしゃい」と声をかけました。(Tôi dặn đứa con lúc đi ra ngoài: \"Con đi cẩn thận nhé\".)"
+  },
+  {
+    "word": "いって いらっしゃい",
+    "meaning": "bạn đi nhé / đi cẩn thận nhé (lời người ở lại dặn người bước ra khỏi nhà)",
+    "reading": "いって いらっしゃい",
+    "sinoVietnamese": "",
+    "example": "毎朝、母は玄関の前で「いってらっしゃい、車に気をつけてね」と笑顔で見送ってくれる。 (Mỗi sáng, mẹ đều đứng trước cửa tươi cười tiễn tôi: \"Con đi học nhé, chú ý xe cộ nhé con!\")"
+  },
+  {
+    "word": "いって まいります",
+    "meaning": "tôi đi đây ạ (lời người rời khỏi nhà chào người ở lại)",
+    "reading": "いって まいります",
+    "sinoVietnamese": "",
+    "example": "靴を履いて「いってまいります」と元気よく家族に挨拶し、駅へと向かいました。 (Xỏ giày xong, tôi chào cả nhà thật to \"Con xin phép đi học đây ạ\" rồi rảo bước ra ga.)"
+  },
+  {
+    "word": "オーストラリア",
+    "meaning": "nước Úc (Australia)",
+    "reading": "オーストラリア",
+    "sinoVietnamese": "",
+    "example": "私の兄は大学を休学して、ワーキングホリデーでオーストラリアに滞在しています。 (Anh trai tôi đã bảo lưu đại học để sang Úc trải nghiệm theo diện vừa học vừa làm.)"
+  }
+]

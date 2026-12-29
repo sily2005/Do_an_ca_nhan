@@ -1,0 +1,268 @@
+[
+  {
+    "word": "ここ",
+    "meaning": "chỗ này, ở đây (gần người nói)",
+    "reading": "ここ",
+    "sinoVietnamese": "",
+    "example": "ここは大学の図書館です。(Ở đây là thư viện của trường đại học.)"
+  },
+  {
+    "word": "そこ",
+    "meaning": "chỗ đó, đó (ở gần người nghe)",
+    "reading": "そこ",
+    "sinoVietnamese": "",
+    "example": "そこは会社の会議室です。(Chỗ đó là phòng họp của công ty.)"
+  },
+  {
+    "word": "あそこ",
+    "meaning": "ở đằng kia (nơi xa cả người nói lẫn người nghe)",
+    "reading": "あそこ",
+    "sinoVietnamese": "",
+    "example": "あそこにある白い建物が、私たちが通っている学校です。 (Tòa nhà màu trắng ở đằng kia chính là trường học mà chúng tôi đang theo học.)"
+  },
+  {
+    "word": "どこ",
+    "meaning": "ở đâu, chỗ nào (từ để hỏi nơi chốn)",
+    "reading": "どこ",
+    "sinoVietnamese": "",
+    "example": "「すみません、お手洗いはどこにありますか。」「あちらの突き当たりです。」 (\"Xin lỗi, nhà vệ sinh ở đâu vậy ạ?\" \"Ở cuối hành lang đằng kia ạ.\")"
+  },
+  {
+    "word": "こちら",
+    "meaning": "phía này, nơi này (lịch sự của ここ)",
+    "reading": "こちら",
+    "sinoVietnamese": "",
+    "example": "どうぞこちらへお入りください。(Xin mời bạn bước vào phía này nhé.)"
+  },
+  {
+    "word": "あちら",
+    "meaning": "phía kia, nơi kia",
+    "reading": "あちら",
+    "sinoVietnamese": "",
+    "example": "エレベーターはあちらにございます。 (Thang máy ở đằng kia.)"
+  },
+  {
+    "word": "どちら",
+    "meaning": "phía nào, hướng nào",
+    "reading": "どちら",
+    "sinoVietnamese": "",
+    "example": "出身はどちらの国ですか。 (Bạn đến từ nước nào?.)"
+  },
+  {
+    "word": "教室",
+    "meaning": "phòng học",
+    "reading": "きょうしつ",
+    "sinoVietnamese": "GIÁO THẤT",
+    "example": "授業が始まるので教室に入りましょう。 (Chúng ta hãy vào lớp vì lớp học sắp bắt đầu.)"
+  },
+  {
+    "word": "食堂",
+    "meaning": "nhà ăn, căn tin",
+    "reading": "しょくどう",
+    "sinoVietnamese": "THỰC ĐƯỜNG",
+    "example": "お昼休みは社員食堂でうどんを食べます。 (Trong giờ nghỉ trưa, tôi ăn mì udon tại căng tin công ty.)"
+  },
+  {
+    "word": "事務所",
+    "meaning": "văn phòng làm việc",
+    "reading": "じむしょ",
+    "sinoVietnamese": "SỰ VỤ SỞ",
+    "example": "書類を取りに事務所へ行きます。 (Tôi đang đến văn phòng để lấy tài liệu.)"
+  },
+  {
+    "word": "会議室",
+    "meaning": "phòng họp",
+    "reading": "かいぎしつ",
+    "sinoVietnamese": "HỘI NGHỊ THẤT",
+    "example": "10時から第2会議室でミーティングを行います。 (Cuộc họp sẽ được tổ chức tại phòng họp thứ hai từ 10:00.)"
+  },
+  {
+    "word": "受付",
+    "meaning": "quầy tiếp tân",
+    "reading": "うけつけ",
+    "sinoVietnamese": "THỤ PHÓ",
+    "example": "会社の受付で来客用のカードをもらいました。 (Tôi đã nhận được thẻ khách tại quầy lễ tân của công ty.)"
+  },
+  {
+    "word": "ロビー",
+    "meaning": "sảnh chờ, tiền sảnh, hành lang",
+    "reading": "ロビー",
+    "sinoVietnamese": "",
+    "example": "ホテルのロビーで友達と待ち合わせをしています。(Tôi đang hẹn gặp bạn ở sảnh chờ khách sạn.)"
+  },
+  {
+    "word": "部屋",
+    "meaning": "căn phòng",
+    "reading": "へや",
+    "sinoVietnamese": "BỘ ỐC",
+    "example": "私の部屋は日当たりが良くて静かです。 (Phòng tôi đầy nắng và yên tĩnh.)"
+  },
+  {
+    "word": "トイレ",
+    "meaning": "nhà vệ sinh, phòng vệ sinh",
+    "reading": "トイレ",
+    "sinoVietnamese": "",
+    "example": "授業が始まる前に、急いでトイレへ行って手を洗いました。 (Trước khi tiết học bắt đầu, tôi tranh thủ chạy vào nhà vệ sinh rửa tay.)"
+  },
+  {
+    "word": "階段",
+    "meaning": "cầu thang",
+    "reading": "かいだん",
+    "sinoVietnamese": "GIAI ĐOẠN",
+    "example": "毎朝健康のためにエレベーターを使わずに階段を上っています。 (Mỗi sáng vì sức khỏe tôi đều đi cầu thang bộ chứ không đi thang máy.)"
+  },
+  {
+    "word": "エレベーター",
+    "meaning": "thang máy",
+    "reading": "エレベーター",
+    "sinoVietnamese": "",
+    "example": "5階までエレベーターで行きましょう。 (Chúng ta hãy đi thang máy lên tầng 5.)"
+  },
+  {
+    "word": "エスカレーター",
+    "meaning": "thang cuốn",
+    "reading": "エスカレーター",
+    "sinoVietnamese": "",
+    "example": "荷物が多いのでエスカレーターを利用します。 (Tôi có rất nhiều hành lý nên tôi sẽ sử dụng thang cuốn.)"
+  },
+  {
+    "word": "国",
+    "meaning": "quốc gia, đất nước; quê hương",
+    "reading": "くに",
+    "sinoVietnamese": "QUỐC",
+    "example": "お国はどちらですか。ベトナムです。(Quốc gia đất nước của bạn là ở đâu vậy? - Dạ là Việt Nam ạ.)"
+  },
+  {
+    "word": "会社",
+    "meaning": "công ty",
+    "reading": "かいしゃ",
+    "sinoVietnamese": "HỘI XÃ",
+    "example": "来月から新しいITの会社で働きます。 (Tôi sẽ làm việc tại một công ty CNTT mới bắt đầu vào tháng tới.)"
+  },
+  {
+    "word": "うち",
+    "meaning": "ngôi nhà của mình",
+    "reading": "うち",
+    "sinoVietnamese": "",
+    "example": "緑に囲まれた閑静な郊外の町に、私たちが暮らすうちが建っています。 (Ngôi nhà chúng tôi đang sống nằm ở một thị trấn ngoại ô yên ả nhiều cây xanh.)"
+  },
+  {
+    "word": "電話",
+    "meaning": "điện thoại, cuộc gọi",
+    "reading": "でんしゃ",
+    "sinoVietnamese": "ĐIỆN THOẠI",
+    "example": "急な用事があるので電話をかけます。 (Tôi sẽ gọi cho bạn vì tôi có việc gấp phải làm.)"
+  },
+  {
+    "word": "靴",
+    "meaning": "đôi giày",
+    "reading": "くつ",
+    "sinoVietnamese": "NGOA",
+    "example": "玄関で靴を脱いで上がってください。 (Vui lòng cởi giày ở lối vào.)"
+  },
+  {
+    "word": "ネクタイ",
+    "meaning": "cà vạt",
+    "reading": "ネクタイ",
+    "sinoVietnamese": "",
+    "example": "面接に行くので青いネクタイを締めました。 (Tôi sắp đi phỏng vấn nên tôi đeo cà vạt màu xanh.)"
+  },
+  {
+    "word": "ワイン",
+    "meaning": "rượu vang",
+    "reading": "ワイン",
+    "sinoVietnamese": "",
+    "example": "お祝いに美味しいフランスのワインを飲みました。 (Chúng tôi uống một ít rượu vang Pháp thơm ngon để ăn mừng.)"
+  },
+  {
+    "word": "タバコ",
+    "meaning": "thuốc lá",
+    "reading": "タバコ",
+    "sinoVietnamese": "",
+    "example": "健康を気遣って、長年吸っていたタバコをきっぱりやめました。 (Nghĩ cho sức khỏe, tôi đã cai dứt điểm thuốc lá sau bao năm hút.)"
+  },
+  {
+    "word": "売り場",
+    "meaning": "quầy bán hàng",
+    "reading": "うりば",
+    "sinoVietnamese": "MẠI TRƯỜNG",
+    "example": "デパートの地下の食品売り場で買い物をします。 (Tôi mua sắm ở khu thực phẩm ở tầng hầm của một cửa hàng bách hóa.)"
+  },
+  {
+    "word": "ちか",
+    "meaning": "dưới lòng đất",
+    "reading": "ちか",
+    "sinoVietnamese": "",
+    "example": "駅ビルの地下には安くておいしい飲食店街が広がっています。 (Dưới tầng hầm tòa nhà ga có cả một khu phố ẩm thực ngon bổ rẻ.)"
+  },
+  {
+    "word": "いくら",
+    "meaning": "bao nhiêu tiền",
+    "reading": "いくら",
+    "sinoVietnamese": "",
+    "example": "このシャツはいくらですか。 (Chiếc áo này giá bao nhiêu?.)"
+  },
+  {
+    "word": "百",
+    "meaning": "trăm (100)",
+    "reading": "ひゃく",
+    "sinoVietnamese": "BÁCH",
+    "example": "このノートを百円で買いました。(Tôi đã mua cuốn vở này với giá một trăm yên.)"
+  },
+  {
+    "word": "千",
+    "meaning": "nghìn (1.000)",
+    "reading": "せん",
+    "sinoVietnamese": "THIÊN",
+    "example": "この本に千円払いました。(Tôi đã trả một nghìn yên cho cuốn sách.)"
+  },
+  {
+    "word": "万",
+    "meaning": "mười nghìn, vạn (10.000)",
+    "reading": "まん",
+    "sinoVietnamese": "VẠN",
+    "example": "新しいパソコンの代金は十万円でした。(Chiếc máy tính mới có giá mười vạn yên.)"
+  },
+  {
+    "word": "すみません",
+    "meaning": "xin lỗi, làm phiền (dùng để xin lỗi hoặc gọi nhân viên/nhờ vả)",
+    "reading": "すみません",
+    "sinoVietnamese": "",
+    "example": "すみません、落としましたよ、ハンカチ。 (Xin lỗi, bạn làm rơi chiếc khăn tay này.)"
+  },
+  {
+    "word": "(を）みせてください",
+    "meaning": "xin hãy cho tôi xem ～ (nói khi mua sắm hoặc muốn xem đồ vật)",
+    "reading": "(を）みせてください",
+    "sinoVietnamese": "",
+    "example": "ショーケースの中にある黒い革の財布をみせてください。 (Làm ơn cho tôi xem chiếc ví da màu đen trong tủ kính với ạ.)"
+  },
+  {
+    "word": "じゃ（~を）ください",
+    "meaning": "tặng, cho",
+    "reading": "じゃ（~を）ください",
+    "sinoVietnamese": "",
+    "example": "じゃ、このリンゴを3つください。 (Vậy thì, xin cho tôi 3 quả táo này.)"
+  },
+  {
+    "word": "しんおおさか",
+    "meaning": "ga Shin-Osaka (nhà ga Shinkansen lớn tại Osaka)",
+    "reading": "しんおおさか",
+    "sinoVietnamese": "",
+    "example": "東京から新幹線に乗って、約２時間半で新大阪に着きました。 (Tôi đi tàu Shinkansen từ Tokyo và đến Shin-Osaka sau khoảng 2 tiếng rưỡi.)"
+  },
+  {
+    "word": "イタリア",
+    "meaning": "ý",
+    "reading": "イタリア",
+    "sinoVietnamese": "",
+    "example": "本場のパスタとピザを味わうためにイタリアへ旅行に行きました。 (Để thưởng thức mì Ý và pizza chính gốc, tôi đã đi du lịch Ý.)"
+  },
+  {
+    "word": "スイス",
+    "meaning": "thụy sĩ",
+    "reading": "スイス",
+    "sinoVietnamese": "",
+    "example": "白銀の雄大なアルプス山脈を見るためにスイスを訪れました。 (Tôi đã đến Thụy Sĩ để chiêm ngưỡng dãy Alps tuyết phủ hùng vĩ.)"
+  }
+]

@@ -1,0 +1,116 @@
+{
+  "id": "bunpou-n4-hou-ga-ii",
+  "level": "N4",
+  "pattern": "〜ほうがいい",
+  "title": "〜ほうがいい",
+  "meaning": "Nên làm gì đó (Đưa ra lời khuyên hữu ích)",
+  "meaningVi": "Nên làm gì đó (Đưa ra lời khuyên hữu ích)",
+  "connection": "Động từ thể Ta (V-た) + ほうがいい",
+  "usageNotes": "Để được tư vấn, dạng quá khứ (行ったほうがいい) là lựa chọn thông thường và nghe mạnh mẽ hơn. Thể phủ định sử dụng dạng ない, không phải quá khứ.",
+  "examples": [
+    {
+      "ja": "熱があるなら、病院に行ったほうがいいですよ。",
+      "furigana": "{熱|ねつ}があるなら、{病院|びょういん}に{行|い}ったほうがいいですよ。",
+      "en": "If you have a fever, you'd better go to the hospital.",
+      "vi": "Nếu bị sốt thì tốt nhất nên đến bệnh viện."
+    },
+    {
+      "ja": "夜遅くに一人で歩かないほうがいい。",
+      "furigana": "{夜|よる}{遅|おそ}くに{一人|ひとり}で{歩|ある}かないほうがいい。",
+      "en": "You'd better not walk alone late at night.",
+      "vi": "Tốt nhất là bạn không nên đi bộ một mình vào đêm khuya."
+    },
+    {
+      "ja": "大事な書類は、コピーしておいたほうがいいですよ。",
+      "furigana": "{大事|だいじ}な{書類|しょるい}は、コピーしておいたほうがいいですよ。",
+      "en": "It's a good idea to make copies of important documents.",
+      "vi": "Tốt nhất là bạn nên sao chép các tài liệu quan trọng."
+    }
+  ],
+  "tags": [
+    "advice"
+  ],
+  "unitId": "grammar-n4-unit-18",
+  "questions": [
+    {
+      "id": "bunpou-n4-hou-ga-ii-q1",
+      "type": "grammar-to-meaning",
+      "sentenceJa": "熱があるなら、病院に行ったほうがいいですよ。",
+      "sentenceVi": "Nếu bị sốt thì tốt nhất nên đến bệnh viện.",
+      "targetGrammar": "〜ほうがいい",
+      "prompt": "Chọn ý nghĩa phù hợp của mẫu ngữ pháp trong câu trên:",
+      "options": [
+        "Đưa (cho người khác); đưa (cho tôi hoặc nhóm của tôi); nhận được",
+        "Ai đó làm giúp việc gì cho mình...",
+        "Nên làm gì đó (Đưa ra lời khuyên hữu ích)",
+        "Làm gì đó giúp cho ai..."
+      ],
+      "correctIndex": 2,
+      "explanation": "Mẫu 「〜ほうがいい」 mang ý nghĩa: \"Nên làm gì đó (Đưa ra lời khuyên hữu ích)\"."
+    },
+    {
+      "id": "bunpou-n4-hou-ga-ii-q2",
+      "type": "meaning-to-grammar",
+      "sentenceJa": "夜遅くに一人で歩かないほうがいい。",
+      "sentenceVi": "Tốt nhất là bạn không nên đi bộ một mình vào đêm khuya.",
+      "targetGrammar": "〜ほうがいい",
+      "prompt": "Dựa vào nghĩa câu tiếng Việt, chọn mẫu ngữ pháp phù hợp:",
+      "options": [
+        "〜ていく",
+        "〜ほうがいい",
+        "〜てもらう",
+        "〜てくださる / 〜ていただく"
+      ],
+      "correctIndex": 1,
+      "explanation": "Để diễn đạt ý nghĩa \"Tốt nhất là bạn không nên đi bộ một mình vào đêm khuya.\", ta sử dụng mẫu 「〜ほうがいい」."
+    },
+    {
+      "id": "bunpou-n4-hou-ga-ii-q3",
+      "type": "grammar-to-meaning",
+      "sentenceJa": "大事な書類は、コピーしておいたほうがいいですよ。",
+      "sentenceVi": "Tốt nhất là bạn nên sao chép các tài liệu quan trọng.",
+      "targetGrammar": "〜ほうがいい",
+      "prompt": "Chọn ý nghĩa phù hợp của mẫu ngữ pháp trong câu trên:",
+      "options": [
+        "Kết thúc hoàn toàn; làm một cách tình cờ; kết thúc việc làm (với sự hối tiếc)",
+        "Nên làm gì đó (Đưa ra lời khuyên hữu ích)",
+        "Làm sẵn gì đó trước (Chuẩn bị)",
+        "Làm điều gì đó và quay lại; đến làm ; (thay đổi) cho đến nay; bắt đầu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mẫu 「〜ほうがいい」 mang ý nghĩa: \"Nên làm gì đó (Đưa ra lời khuyên hữu ích)\"."
+    },
+    {
+      "id": "bunpou-n4-hou-ga-ii-q4",
+      "type": "meaning-to-grammar",
+      "sentenceJa": "熱があるなら、病院に行ったほうがいいですよ。",
+      "sentenceVi": "Nếu bị sốt thì tốt nhất nên đến bệnh viện.",
+      "targetGrammar": "〜ほうがいい",
+      "prompt": "Chọn mẫu ngữ pháp phù hợp diễn đạt ý nghĩa \"Nên làm gì đó (Đưa ra lời khuyên hữu ích)\":",
+      "options": [
+        "〜てみる",
+        "〜ほうがいい",
+        "〜とき",
+        "〜てある"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là 「〜ほうがいい」."
+    },
+    {
+      "id": "bunpou-n4-hou-ga-ii-q5",
+      "type": "grammar-to-meaning",
+      "sentenceJa": "熱があるなら、病院に行ったほうがいいですよ。",
+      "sentenceVi": "Nếu bị sốt thì tốt nhất nên đến bệnh viện.",
+      "targetGrammar": "〜ほうがいい",
+      "prompt": "Ý nghĩa chính của cấu trúc 「〜ほうがいい」 là gì?",
+      "options": [
+        "Trong khi ; trong suốt (toàn bộ thời gian); tại một thời điểm nào đó trong thời gian",
+        "Trông giống như; có vẻ ; có vẻ sắp",
+        "Nên làm gì đó (Đưa ra lời khuyên hữu ích)",
+        "Nghe nói là... (Truyền đạt lại thông tin)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mẫu 「〜ほうがいい」 mang ý nghĩa: \"Nên làm gì đó (Đưa ra lời khuyên hữu ích)\"."
+    }
+  ]
+}

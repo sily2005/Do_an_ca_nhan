@@ -1,0 +1,296 @@
+[
+  {
+    "word": "切る",
+    "meaning": "cắt, gọt (hoa quả, giấy)",
+    "reading": "きる",
+    "sinoVietnamese": "THIẾT",
+    "example": "ハサミを使って、色紙をきれいな星の形に切りました。 (Tôi dùng chiếc kéo cắt tờ giấy màu thành hình ngôi sao xinh xắn.)"
+  },
+  {
+    "word": "送る",
+    "meaning": "gửi hàng, gửi thư",
+    "reading": "おくる",
+    "sinoVietnamese": "TỐNG",
+    "example": "宅配便の営業所へ持ち込んで、故郷の両親へ小包の荷物を送りました。 (Tôi đem kiện hàng nhỏ ra bưu cục chuyển phát nhanh để gửi về quê cho bố mẹ.)"
+  },
+  {
+    "word": "あげる",
+    "meaning": "tặng, cho (người khác)",
+    "reading": "あげる",
+    "sinoVietnamese": "",
+    "example": "友達の誕生日に心を込めて選んだマフラーをあげました。 (Nhân ngày sinh nhật bạn, tôi đã tặng chiếc khăn quàng cổ chọn bằng cả tấm lòng.)"
+  },
+  {
+    "word": "もらう",
+    "meaning": "nhận, được tặng",
+    "reading": "もらう",
+    "sinoVietnamese": "",
+    "example": "先生から記念に万年筆をもらいました。(Tôi đã nhận được chiếc bút máy kỷ niệm do thầy giáo trao tặng.)"
+  },
+  {
+    "word": "貸す",
+    "meaning": "cho mượn, cho vay",
+    "reading": "かす",
+    "sinoVietnamese": "THẢI",
+    "example": "急に雨が降ってきたので、傘を持っていなかった同僚に予備の傘を貸しました。 (Trời đổ mưa bất chợt nên tôi cho người đồng nghiệp không mang ô mượn chiếc ô dự phòng.)"
+  },
+  {
+    "word": "借りる",
+    "meaning": "mượn, vay (từ ai đó, từ thư viện)",
+    "reading": "かりる",
+    "sinoVietnamese": "TÁ",
+    "example": "大学の図書館から日本文学に関する専門書を3冊借りました。 (Tôi đã mượn 3 cuốn sách chuyên ngành về văn học Nhật Bản từ thư viện trường đại học.)"
+  },
+  {
+    "word": "かける",
+    "meaning": "gọi điện (電話をかける)",
+    "reading": "かける",
+    "sinoVietnamese": "",
+    "example": "用事があったので、休憩時間に故郷の家族へ電話をかけました。 (Vì có việc cần trao đổi nên trong giờ giải lao tôi đã gọi điện về cho gia đình.)"
+  },
+  {
+    "word": "手",
+    "meaning": "bàn tay",
+    "reading": "て",
+    "sinoVietnamese": "THỦ",
+    "example": "食事をする前には、石けんで手の指の間までしっかり洗います。 (Trước khi dùng bữa, ta hãy rửa tay thật kỹ từng kẽ ngón bằng xà phòng.)"
+  },
+  {
+    "word": "はし",
+    "meaning": "đôi đũa ăn cơm",
+    "reading": "はし",
+    "sinoVietnamese": "",
+    "example": "日本の和食を食べるときは、木製の塗り箸を上手に使います。 (Khi thưởng thức ẩm thực Nhật Bản, tôi dùng đôi đũa gỗ sơn rất thành thạo.)"
+  },
+  {
+    "word": "スプーン",
+    "meaning": "chiếc thìa, muỗng ăn",
+    "reading": "スプーン",
+    "sinoVietnamese": "",
+    "example": "温かいコーンスープを飲むときは、大きめのスプーンを使います。 (Khi uống món súp ngô nóng hổi, tôi dùng một chiếc thìa tương đối to.)"
+  },
+  {
+    "word": "ナイフ",
+    "meaning": "con dao ăn, dao thái",
+    "reading": "ナイフ",
+    "sinoVietnamese": "",
+    "example": "洋食のマナーに従って、右手でナイフを持って肉を切ります。 (Theo đúng phép lịch sự bàn ăn phương Tây, tôi cầm dao bằng tay phải để cắt thịt.)"
+  },
+  {
+    "word": "フォーク",
+    "meaning": "chiếc nĩa, xiên",
+    "reading": "フォーク",
+    "sinoVietnamese": "",
+    "example": "パスタをフォークにくるくると巻きつけて上手に食べました。 (Tôi khéo léo cuộn tròn sợi mì Ý quanh chiếc nĩa rồi thưởng thức.)"
+  },
+  {
+    "word": "はさみ",
+    "meaning": "cái kéo",
+    "reading": "はさみ",
+    "sinoVietnamese": "",
+    "example": "切れ味の良い事務用のはさみで段ボールのテープを切りました。 (Tôi dùng chiếc kéo văn phòng sắc bén để cắt băng dính thùng các-tông.)"
+  },
+  {
+    "word": "ファクス",
+    "meaning": "máy fax",
+    "reading": "ファクス",
+    "sinoVietnamese": "",
+    "example": "注文書の書類を取引先の事務所へファクスで送信しました。 (Tôi đã gửi bản hợp đồng đặt hàng sang văn phòng đối tác bằng máy fax.)"
+  },
+  {
+    "word": "ワープロ",
+    "meaning": "máy đánh chữ",
+    "reading": "ワープロ",
+    "sinoVietnamese": "",
+    "example": "パソコンが普及する前は、会社でワープロを使って文書を作っていました。 (Trước khi có máy tính phổ biến, công ty dùng máy xử lý văn bản để gõ tài liệu.)"
+  },
+  {
+    "word": "パソコン",
+    "meaning": "máy tính cá nhân",
+    "reading": "パソコン",
+    "sinoVietnamese": "",
+    "example": "仕事の効率を上げるために、高性能な薄型ノートパソコンを愛用しています。 (Để nâng cao hiệu suất công việc, tôi tin dùng chiếc máy tính xách tay mỏng nhẹ cấu hình cao.)"
+  },
+  {
+    "word": "パンチ",
+    "meaning": "kìm dập lỗ, cái dập lỗ (giấy)",
+    "reading": "パンチ",
+    "sinoVietnamese": "",
+    "example": "書類をファイルにとじるためにパンチで穴を開けます。(Tôi dùng kìm dập lỗ để bấm lỗ kẹp tài liệu vào bìa còng.)"
+  },
+  {
+    "word": "ホッチキス",
+    "meaning": "kim bấm",
+    "reading": "ホッチキス",
+    "sinoVietnamese": "",
+    "example": "散らばった資料の左上の角をホッチキスでパチンと留めました。 (Tôi dùng dập ghim bấm gọn gàng góc trên bên trái xấp tài liệu.)"
+  },
+  {
+    "word": "セロテープ",
+    "meaning": "băng nhựa",
+    "reading": "セロテープ",
+    "sinoVietnamese": "",
+    "example": "破れた紙の裏側を透明なセロテープできれいに補修しました。 (Tôi dán băng dính trong suốt vào mặt sau trang giấy bị rách để sửa lại.)"
+  },
+  {
+    "word": "けしゴム",
+    "meaning": "cục tẩy",
+    "reading": "けしゴム",
+    "sinoVietnamese": "",
+    "example": "書き間違えたデッサンの線をプラスチックけしゴムで丁寧に消しました。 (Tôi dùng cục tẩy dẻo cẩn thận bôi sạch nét vẽ chì phác thảo bị sai.)"
+  },
+  {
+    "word": "かみ",
+    "meaning": "giấy",
+    "reading": "かみ",
+    "sinoVietnamese": "",
+    "example": "ノートの白い紙にペンで丁寧に文字を書きます。(Tôi dùng bút nắn nót viết chữ lên trang giấy trắng của cuốn vở.)"
+  },
+  {
+    "word": "花",
+    "meaning": "bông hoa",
+    "reading": "はな",
+    "sinoVietnamese": "HOA",
+    "example": "花屋さんの店先に色とりどりの美しい春の花が並んでいます。 (Trước hiên tiệm hoa bày la liệt những đóa hoa xuân rực rỡ sắc màu.)"
+  },
+  {
+    "word": "シャツ",
+    "meaning": "áo sơ mi",
+    "reading": "シャツ",
+    "sinoVietnamese": "",
+    "example": "新しいシャツを手に入れて、仕事の効率がぐんと上がりました。 (Tôi có một chiếc áo mới và hiệu quả công việc của tôi đã được cải thiện đáng kể.)"
+  },
+  {
+    "word": "プレゼント",
+    "meaning": "món quà tặng",
+    "reading": "プレゼント",
+    "sinoVietnamese": "",
+    "example": "誕生日に友達から心のこもったすてきなプレゼントをもらいました。 (Vào ngày sinh nhật, tôi nhận được món quà tuyệt vời chan chứa tình cảm.)"
+  },
+  {
+    "word": "荷物",
+    "meaning": "hành lý, kiện hàng",
+    "reading": "にもつ",
+    "sinoVietnamese": "HÀ VẬT",
+    "example": "旅行の重い荷物をホテルのフロントに預けて観光に出かけました。 (Tôi gửi hành lý cồng kềnh tại quầy lễ tân khách sạn rồi thảnh thơi đi tham quan.)"
+  },
+  {
+    "word": "お金",
+    "meaning": "tiền bạc",
+    "reading": "おかね",
+    "sinoVietnamese": "KIM",
+    "example": "買い物をする前に、ATMでお金を少し下ろしておきました。 (Trước khi đi mua sắm, tôi ghé cây ATM rút một ít tiền mặt dự phòng.)"
+  },
+  {
+    "word": "きっぷ",
+    "meaning": "vé",
+    "reading": "きっぷ",
+    "sinoVietnamese": "",
+    "example": "駅の券売機で目的地までの片道切符を購入しました。 (Tôi mua chiếc vé một chiều đến điểm cần tới tại máy bán vé ở ga.)"
+  },
+  {
+    "word": "クリスマス",
+    "meaning": "lễ giáng sinh",
+    "reading": "クリスマス",
+    "sinoVietnamese": "",
+    "example": "クリスマスの準備のために、朝早くから会場へ向かいました。 (Tôi đến địa điểm từ sáng sớm để chuẩn bị đón Giáng sinh.)"
+  },
+  {
+    "word": "父",
+    "meaning": "bố, cha",
+    "reading": "ちち",
+    "sinoVietnamese": "PHỤ",
+    "example": "父はいつも優しくて、私のことを応援してくれます。 (Bố tôi luôn tốt bụng và ủng hộ tôi.)"
+  },
+  {
+    "word": "母",
+    "meaning": "mẹ tôi",
+    "reading": "はは",
+    "sinoVietnamese": "MẪU",
+    "example": "母はいつも家族の健康を考えて栄養満点の料理を作ってくれます。 (Mẹ luôn lo cho sức khỏe cả nhà và nấu những món ăn giàu dinh dưỡng.)"
+  },
+  {
+    "word": "これから",
+    "meaning": "từ bây giờ, sau đây",
+    "reading": "これから",
+    "sinoVietnamese": "",
+    "example": "これから友達と一緒に晩ご飯を食べに行きます。(Từ bây giờ tôi cùng bạn bè đi ăn bữa tối.)"
+  },
+  {
+    "word": "お父さん",
+    "meaning": "bố, cha",
+    "reading": "おとうさん",
+    "sinoVietnamese": "PHỤ",
+    "example": "お父さんとよく電話で最近の出来事について話します。 (Tôi thường nói chuyện với bố qua điện thoại về những sự kiện gần đây.)"
+  },
+  {
+    "word": "お母さん",
+    "meaning": "mẹ",
+    "reading": "おかあさん",
+    "sinoVietnamese": "MẪU",
+    "example": "お母さんの笑顔を見ると、とても元気が出ます。 (Nhìn thấy nụ cười của mẹ, tôi cảm thấy được khích lệ rất nhiều.)"
+  },
+  {
+    "word": "もう",
+    "meaning": "đã... rồi (diễn tả hành động đã hoàn tất)",
+    "reading": "もう",
+    "sinoVietnamese": "",
+    "example": "「今日の宿題はもう終わりましたか。」「はい、先ほど終わりました。」 (\"Bạn đã làm xong bài tập hôm nay chưa?\" \"Vâng, tôi vừa làm xong lúc nãy rồi.\")"
+  },
+  {
+    "word": "まだ",
+    "meaning": "chưa, vẫn chưa (hành động chưa diễn ra, đi với phủ định)",
+    "reading": "まだ",
+    "sinoVietnamese": "",
+    "example": "「お昼ご飯を食べましたか。」「いいえ、忙しくてまだ食べていません。」 (\"Bạn đã ăn trưa chưa?\" \"Chưa, bận quá nên tôi vẫn chưa ăn.\")"
+  },
+  {
+    "word": "ごめんださい",
+    "meaning": "xin lỗi (lời xin lỗi thân mật, viết chuẩn là ごめんなさい)",
+    "reading": "ごめんださい",
+    "sinoVietnamese": "",
+    "example": "待ち合わせの約束の時間に遅れてしまって、本当にごめんなさい。 (Để bạn phải đợi đến muộn giờ hẹn thế này, tôi thực sự xin lỗi nhé.)"
+  },
+  {
+    "word": "いらっしゃい",
+    "meaning": "chào mừng bạn đã đến chơi (lời chủ nhà đón khách thân quen)",
+    "reading": "いらっしゃい",
+    "sinoVietnamese": "",
+    "example": "「こんにちは、遊びに来ました。」「いらっしゃい、どうぞ上がって寛いでね。」 (\"Chào bạn, tôi đến chơi đây.\" \"Chào mừng bạn, mời bạn vào nhà ngồi chơi tự nhiên nhé.\")"
+  },
+  {
+    "word": "いってきます",
+    "meaning": "tôi đi đây (chào trước khi ra khỏi nhà)",
+    "reading": "いってきます",
+    "sinoVietnamese": "",
+    "example": "玄関で靴を履きながら、「いってきます」と元気に出発しました。 (Vừa xỏ giày ở tiền sảnh, tôi vừa vui vẻ cất lời: \"Con đi học đây ạ\".)"
+  },
+  {
+    "word": "しつれします",
+    "meaning": "xin phép thất lễ, xin lỗi làm phiền (viết chuẩn là 失礼します)",
+    "reading": "しつれします",
+    "sinoVietnamese": "",
+    "example": "「失礼します」と頭を下げて挨拶をしてから、面接の部屋に入りました。 (Tôi cúi đầu chào \"Xin phép làm phiền ạ\" rồi mới bước vào phòng phỏng vấn.)"
+  },
+  {
+    "word": "旅行",
+    "meaning": "du lịch, chuyến đi",
+    "reading": "りょこう",
+    "sinoVietnamese": "LỮ HÀNH",
+    "example": "夏休みに家族みんなで温泉旅行に行きました。(Vào kỳ nghỉ hè cả gia đình tôi đã đi du lịch suối nước nóng.)"
+  },
+  {
+    "word": "お土産",
+    "meaning": "quà lưu niệm",
+    "reading": "おみやげ",
+    "sinoVietnamese": "THỔ SẢN",
+    "example": "京都へ行った友達から美味しいお土産をもらいました。 (Tôi đã nhận được một món quà lưu niệm ngon lành từ một người bạn đã đến Kyoto.)"
+  },
+  {
+    "word": "ヨーロッパ",
+    "meaning": "châu Âu",
+    "reading": "ヨーロッパ",
+    "sinoVietnamese": "",
+    "example": "夏休みを利用して、フランスやイタリアなどヨーロッパの国々を旅しました。 (Tranh thủ kỳ nghỉ hè, tôi đã đi du lịch các nước châu Âu như Pháp và Ý.)"
+  }
+]

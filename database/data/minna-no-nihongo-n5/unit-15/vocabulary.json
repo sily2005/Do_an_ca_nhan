@@ -1,0 +1,191 @@
+[
+  {
+    "word": "立ちます",
+    "meaning": "đứng dậy, đứng (tự động từ)",
+    "reading": "たちます",
+    "sinoVietnamese": "LẬP",
+    "example": "電車でお年寄りが乗ってきたので、すぐに席を立って譲りました。 (Thấy cụ già bước lên tàu điện, tôi lập tức đứng dậy nhường chỗ.)"
+  },
+  {
+    "word": "座ります",
+    "meaning": "ngồi xuống (ghế: いすに座る)",
+    "reading": "すわります",
+    "sinoVietnamese": "TỌA",
+    "example": "公園の木陰のベンチに座って、持ってきたお弁当を食べました。 (Ngồi trên chiếc ghế dài dưới bóng râm công viên, tôi ăn hộp cơm mang theo.)"
+  },
+  {
+    "word": "使います",
+    "meaning": "sử dụng, dùng (máy tính, bút, dụng cụ)",
+    "reading": "つかいます",
+    "sinoVietnamese": "SỬ",
+    "example": "料理を作るときは、よく研いだ包丁を注意しながら使います。 (Khi nấu ăn, tôi cẩn thận dùng con dao làm bếp đã được mài sắc.)"
+  },
+  {
+    "word": "置きます",
+    "meaning": "đặt, để (đồ vật)",
+    "reading": "おきます",
+    "sinoVietnamese": "TRÍ",
+    "example": "脱いだ靴を玄関の隅にきちんと置きます。(Tôi đặt đôi giày đã cởi ngay ngắn vào góc lối vào nhà.)"
+  },
+  {
+    "word": "作ります，造ります",
+    "meaning": "chế tạo, nấu nướng, làm ra",
+    "reading": "つくります",
+    "sinoVietnamese": "TÁC TẠO",
+    "example": "週末に市場で買った新鮮な材料を使って、美味しいカレーを作りました。 (Dùng nguyên liệu tươi ngon mua ở chợ cuối tuần, tôi đã nấu nồi cà ri tuyệt hảo.)"
+  },
+  {
+    "word": "売ります",
+    "meaning": "bán (hàng hóa, vé)",
+    "reading": "うります",
+    "sinoVietnamese": "MẠI",
+    "example": "駅前のベーカリーでは、毎日焼きたての美味しいパンを売っています。 (Tiệm bánh trước ga ngày nào cũng bày bán những mẻ bánh mì nướng thơm lừng.)"
+  },
+  {
+    "word": "知ります",
+    "meaning": "biết, nhận biết (thông tin)",
+    "reading": "しります",
+    "sinoVietnamese": "TRI",
+    "example": "ニュースを見て初めてその大事件の真相を知りました。 (Xem bản tin thời sự tôi mới vỡ lẽ biết được chân tướng vụ đại án đó.)"
+  },
+  {
+    "word": "住みます",
+    "meaning": "sinh sống, định cư (ở đâu: 大阪に住む)",
+    "reading": "すみます",
+    "sinoVietnamese": "TRÚ",
+    "example": "日本の大学を卒業した後は、交通が便利な東京に住みたいです。 (Sau khi tốt nghiệp đại học ở Nhật, tôi muốn sinh sống tại Tokyo tiện nghi.)"
+  },
+  {
+    "word": "研究します",
+    "meaning": "nghiên cứu (chuyên ngành khoa học)",
+    "reading": "けんきゅうします",
+    "sinoVietnamese": "NGHIÊN CỨU",
+    "example": "大学院の実験室で再生可能エネルギーの新しい技術を研究しています。 (Tại phòng thí nghiệm cao học, tôi đang nghiên cứu công nghệ năng lượng tái tạo mới.)"
+  },
+  {
+    "word": "知って います",
+    "meaning": "đang biết, nắm rõ",
+    "reading": "しっています",
+    "sinoVietnamese": "TRI",
+    "example": "「あの有名なピアニストを知っていますか」「はい、よく知っています」 (Bạn có biết người nghệ sĩ dương cầm nổi tiếng kia không? - Vâng, tôi biết rất rõ ạ.)"
+  },
+  {
+    "word": "住んでいます",
+    "meaning": "sống, cư trú (ở Osaka: 大阪に～)",
+    "reading": "すんでいます",
+    "sinoVietnamese": "TRÚ",
+    "example": "私は現在、緑が多くて静かな神奈川県の横浜市に住んでいます。 (Hiện tại tôi đang sống tại thành phố Yokohama thanh bình nhiều cây xanh ở Kanagawa.)"
+  },
+  {
+    "word": "資料",
+    "meaning": "tài liệu, tư liệu phục vụ cuộc họp/học tập",
+    "reading": "しりょう",
+    "sinoVietnamese": "TƯ LIỆU",
+    "example": "明日のプレゼンに向けて、グラフを含めた発表用の資料を印刷しました。 (Chuẩn bị cho bài thuyết trình ngày mai, tôi đã in tập tài liệu gồm các biểu đồ.)"
+  },
+  {
+    "word": "カタログ",
+    "meaning": "cuốn danh mục sản phẩm (catalogue)",
+    "reading": "カタログ",
+    "sinoVietnamese": "",
+    "example": "家電量販店で最新のノートパソコンのカタログをもらって持ち帰った。 (Tôi lấy cuốn danh mục laptop đời mới nhất ở siêu thị điện máy mang về nhà xem.)"
+  },
+  {
+    "word": "時刻表",
+    "meaning": "lịch trình tàu xe, thời gian biểu",
+    "reading": "じこくひょう",
+    "sinoVietnamese": "THỜI KHẮC BIỂU",
+    "example": "駅の掲示板で次の電車の発車時刻表を確認しました。(Tôi kiểm tra thời gian biểu chuyến tàu tiếp theo trên bảng tin ở nhà ga.)"
+  },
+  {
+    "word": "服",
+    "meaning": "quần áo",
+    "reading": "ふく",
+    "sinoVietnamese": "PHỤC",
+    "example": "新しい服を手に入れて、仕事の効率がぐんと上がりました。 (Tôi có quần áo mới và hiệu quả công việc của tôi đã được cải thiện đáng kể.)"
+  },
+  {
+    "word": "製品",
+    "meaning": "sản phẩm",
+    "reading": "せいひん",
+    "sinoVietnamese": "CHẾ PHẨM",
+    "example": "新しい製品を手に入れて、仕事の効率がぐんと上がりました。 (Tôi đã có được một sản phẩm mới và hiệu quả công việc của tôi đã được cải thiện đáng kể.)"
+  },
+  {
+    "word": "ソフト",
+    "meaning": "phần mềm máy tính (software)",
+    "reading": "ソフト",
+    "sinoVietnamese": "",
+    "example": "パソコンの動作を安定させるため、最新のウイルス対策ソフトを導入した。 (Để máy tính hoạt động ổn định, tôi đã cài đặt phần mềm diệt virus phiên bản mới nhất.)"
+  },
+  {
+    "word": "専門",
+    "meaning": "chuyên môn, ngành nghề chuyên sâu",
+    "reading": "せんもん",
+    "sinoVietnamese": "CHUYÊN MÔN",
+    "example": "大学院では、人工知能と自然言語処理の分野を専門に研究しています。 (Ở bậc cao học, tôi nghiên cứu chuyên sâu về lĩnh vực trí tuệ nhân tạo và xử lý ngôn ngữ tự nhiên.)"
+  },
+  {
+    "word": "歯医者",
+    "meaning": "nha sĩ",
+    "reading": "はいしゃ",
+    "sinoVietnamese": "XỈ Y GIẢ",
+    "example": "誕生日に歯医者へ感謝の気持ちを込めて手紙を書きました。 (Vào ngày sinh nhật của tôi, tôi đã viết một lá thư cho nha sĩ để bày tỏ lòng biết ơn của mình.)"
+  },
+  {
+    "word": "床屋",
+    "meaning": "tiệm làm tóc",
+    "reading": "とこや",
+    "sinoVietnamese": "SÀNG ỐC",
+    "example": "床屋にはたくさんの観光客が訪れていて賑やかです。 (Có rất nhiều khách du lịch ghé thăm tiệm cắt tóc và nó rất sôi động.)"
+  },
+  {
+    "word": "プレイガイド",
+    "meaning": "quầy bán vé xem kịch, hòa nhạc (playguide)",
+    "reading": "プレイガイド",
+    "sinoVietnamese": "",
+    "example": "人気のミュージカルのチケットを予約するため、駅前のプレイガイドに並んだ。 (Để đặt mua vé xem vở nhạc kịch ăn khách, tôi đã xếp hàng tại quầy bán vé trước ga.)"
+  },
+  {
+    "word": "独身",
+    "meaning": "độc thân (chưa kết hôn)",
+    "reading": "どくしん",
+    "sinoVietnamese": "ĐỘC THÂN",
+    "example": "彼はまだ独身で、アパートで気ままに一人暮らしをしています。(Anh ấy vẫn còn độc thân, sống một mình thoải mái trong căn hộ.)"
+  },
+  {
+    "word": "特に",
+    "meaning": "đặc biệt là (nhấn mạnh sự nổi trội)",
+    "reading": "とくに",
+    "sinoVietnamese": "ĐẶC",
+    "example": "果物はどれも好きですが、夏の時期は特に甘いスイカが一番の好物です。 (Hoa quả nào tôi cũng thích, nhưng mùa hè thì đặc biệt là dưa hấu ngọt luôn là món ưa chuộng nhất.)"
+  },
+  {
+    "word": "思い出します",
+    "meaning": "nhớ lại, hồi tưởng lại",
+    "reading": "思い出します",
+    "sinoVietnamese": "TƯ XUẤT",
+    "example": "古いアルバムの写真を開くと、楽しかった幼い頃の思い出が次々とよみがえる。 (Khi mở cuốn album ảnh cũ, những kỷ niệm thời thơ ấu vui tươi lại ùa về trong tâm trí tôi.)"
+  },
+  {
+    "word": "ご家族",
+    "meaning": "gia đình của bạn (kính ngữ khi nhắc đến người thân của đối phương)",
+    "reading": "ご家族",
+    "sinoVietnamese": "GIA TỘC",
+    "example": "「国のご家族はお元気でいらっしゃいますか。」「はい、おかげさまで。」 (\"Gia đình của bạn ở quê nhà vẫn mạnh khỏe chứ ạ?\" \"Vâng, trộm vía mọi người vẫn khỏe ạ.\")"
+  },
+  {
+    "word": "いらっしゃいます",
+    "meaning": "ở, có, đi, đến (kính ngữ của います, いきます, きます)",
+    "reading": "いらっしゃいます",
+    "sinoVietnamese": "",
+    "example": "「社長は奥の応接室にいらっしゃいますので、どうぞご案内いたします。」 (\"Giám đốc đang ở phòng tiếp khách phía trong, xin mời quý khách đi theo tôi ạ.\")"
+  },
+  {
+    "word": "高校",
+    "meaning": "trường trung học phổ thông, trường cấp ba",
+    "reading": "高校",
+    "sinoVietnamese": "CAO HIỆU",
+    "example": "地元の公立高校に通っていた頃は、毎朝自転車で坂道を登っていました。 (Hồi còn học ở trường cấp ba công lập địa phương, sáng nào tôi cũng đạp xe leo dốc.)"
+  }
+]

@@ -1,0 +1,331 @@
+[
+  {
+    "word": "これ",
+    "meaning": "cái này, đây (ở gần người nói)",
+    "reading": "これ",
+    "sinoVietnamese": "",
+    "example": "これは日本語の辞書です。(Cái này là cuốn từ điển tiếng Nhật.)"
+  },
+  {
+    "word": "それ",
+    "meaning": "cái đó (gần người nghe)",
+    "reading": "それ",
+    "sinoVietnamese": "",
+    "example": "それは日本語の辞書ですか。(Cái đó có phải là cuốn từ điển tiếng Nhật không?)"
+  },
+  {
+    "word": "あれ",
+    "meaning": "cái kia (ở xa cả hai người)",
+    "reading": "あれ",
+    "sinoVietnamese": "",
+    "example": "あれは誰の車ですか。(Cái kia là xe ô tô của ai thế?)"
+  },
+  {
+    "word": "この",
+    "meaning": "cuốn này, chiếc này (gần người nói)",
+    "reading": "この",
+    "sinoVietnamese": "",
+    "example": "この本は日本語の学習にとても役に立ちます。(Cuốn này là sách rất có ích cho việc học tiếng Nhật.)"
+  },
+  {
+    "word": "その",
+    "meaning": "đó, ấy (đứng trước danh từ, gần người nghe)",
+    "reading": "その",
+    "sinoVietnamese": "",
+    "example": "その本を読んでもいいですか。(Tôi có thể đọc cuốn sách đó được không?)"
+  },
+  {
+    "word": "あの",
+    "meaning": "kia (đứng trước danh từ, xa cả hai người)",
+    "reading": "あの",
+    "sinoVietnamese": "",
+    "example": "あの方はどなたですか。(Vị kia là ai thế ạ?)"
+  },
+  {
+    "word": "本",
+    "meaning": "cuốn sách",
+    "reading": "ほん",
+    "sinoVietnamese": "BẢN",
+    "example": "寝る前にベッドの中で面白い推理小説の本を読みます。 (Trước khi ngủ, tôi nằm trên giường đọc cuốn tiểu thuyết trinh thám thú vị.)"
+  },
+  {
+    "word": "辞書",
+    "meaning": "cuốn từ điển",
+    "reading": "じしょ",
+    "sinoVietnamese": "TỪ THƯ",
+    "example": "分からない単語に出会ったら、すぐにスマートフォンの電子辞書を引きます。 (Khi gặp từ vựng không hiểu, tôi liền tra từ điển điện tử trên điện thoại ngay.)"
+  },
+  {
+    "word": "雑誌",
+    "meaning": "cuốn tạp chí",
+    "reading": "ざっし",
+    "sinoVietnamese": "TẠP CHÍ",
+    "example": "駅の売店で最新のファッションや旅行の雑誌を買いました。 (Tại sạp báo nhà ga, tôi đã mua cuốn tạp chí thời trang và du lịch mới nhất.)"
+  },
+  {
+    "word": "新聞",
+    "meaning": "tờ báo, nhật báo",
+    "reading": "しんぶん",
+    "sinoVietnamese": "TÂN VĂN",
+    "example": "毎朝淹れたてのコーヒーを飲みながら朝刊の新聞を読みます。 (Mỗi sáng tôi vừa nhâm nhi tách cà phê nóng vừa đọc tờ báo buổi sớm.)"
+  },
+  {
+    "word": "ノート",
+    "meaning": "vở ghi chép, cuốn tập",
+    "reading": "ノート",
+    "sinoVietnamese": "",
+    "example": "先生が黒板に書いた大切なポイントをノートに丁寧にメモしました。 (Tôi nắn nót ghi lại các ý trọng tâm thầy viết trên bảng vào cuốn vở.)"
+  },
+  {
+    "word": "手帳",
+    "meaning": "sổ tay cá nhân, sổ lịch trình",
+    "reading": "てちょう",
+    "sinoVietnamese": "THỦ TRƯỚNG",
+    "example": "仕事のスケジュールや大事な約束を手帳にしっかり書き留めています。 (Tôi luôn ghi chép cẩn thận lịch trình công việc và các cuộc hẹn vào sổ tay.)"
+  },
+  {
+    "word": "名詞",
+    "meaning": "danh thiếp (名刺)",
+    "reading": "めいし",
+    "sinoVietnamese": "DANH TỪ",
+    "example": "初対面の取引先のお客様に両手で丁寧に名刺をお渡ししました。 (Tôi dùng hai tay trao danh thiếp một cách lịch sự cho đối tác trong lần đầu gặp gỡ.)"
+  },
+  {
+    "word": "カード",
+    "meaning": "thẻ (thẻ ngân hàng, thẻ tích điểm)",
+    "reading": "カード",
+    "sinoVietnamese": "",
+    "example": "コンビニでの買い物は小銭を出さずにクレジットカードで支払います。 (Mua đồ ở cửa hàng tiện lợi tôi thanh toán bằng thẻ tín dụng không cần dùng tiền lẻ.)"
+  },
+  {
+    "word": "テレホンカード",
+    "meaning": "thẻ, quân bài",
+    "reading": "テレホンカード",
+    "sinoVietnamese": "",
+    "example": "公衆電話を使うために、緑色のテレホンカードを差し込みました。 (Để gọi bốt điện thoại công cộng, tôi đút chiếc thẻ điện thoại màu xanh vào.)"
+  },
+  {
+    "word": "鉛筆",
+    "meaning": "cây bút chì",
+    "reading": "えんぴつ",
+    "sinoVietnamese": "DUYÊN BÚT",
+    "example": "試験のマークシートは2Bの鉛筆で濃く塗りつぶしてください。 (Phiếu trả lời trắc nghiệm xin hãy dùng bút chì 2B để tô thật đậm.)"
+  },
+  {
+    "word": "ボールペン",
+    "meaning": "bút bi",
+    "reading": "ボールペン",
+    "sinoVietnamese": "",
+    "example": "公式な書類の記入には黒または青のボールペンを使用します。 (Khi điền vào giấy tờ hành chính chính thức, ta dùng bút bi mực đen hoặc xanh.)"
+  },
+  {
+    "word": "シャープペンシル",
+    "meaning": "bút chì kim, chì bấm",
+    "reading": "シャープペンシル",
+    "sinoVietnamese": "",
+    "example": "このシャープペンシルは軽くて長時間の勉強でも手が疲れません。 (Chiếc bút chì kim này rất nhẹ nên dù học lâu cũng không bị mỏi tay.)"
+  },
+  {
+    "word": "かぎ",
+    "meaning": "chìa khóa",
+    "reading": "かぎ",
+    "sinoVietnamese": "",
+    "example": "新しいかぎを手に入れて、仕事の効率がぐんと上がりました。 (Tôi đã nhận được chìa khóa mới và hiệu quả công việc của tôi đã được cải thiện đáng kể.)"
+  },
+  {
+    "word": "時計",
+    "meaning": "đồng hồ (đeo tay, treo tường)",
+    "reading": "とけい",
+    "sinoVietnamese": "THỜI KẾ",
+    "example": "成人のお祝いに祖父からプレゼントされた腕時計を愛用しています。 (Tôi rất trân quý chiếc đồng hồ đeo tay được ông tặng nhân dịp trưởng thành.)"
+  },
+  {
+    "word": "傘",
+    "meaning": "chiếc ô, cây dù",
+    "reading": "かさ",
+    "sinoVietnamese": "TẢN",
+    "example": "急に雨が降ってきたので、駅前のコンビニでビニール傘を買いました。 (Trời bất chợt đổ mưa nên tôi ghé cửa hàng tiện lợi trước ga mua chiếc ô trong suốt.)"
+  },
+  {
+    "word": "かばん",
+    "meaning": "túi xách, cặp sách, ba lô",
+    "reading": "かばん",
+    "sinoVietnamese": "",
+    "example": "ノートパソコンや筆記用具を黒いビジネスかばんに入れました。 (Tôi xếp máy tính xách tay và đồ dùng học tập vào chiếc cặp công sở màu đen.)"
+  },
+  {
+    "word": "[カセット] テーブ",
+    "meaning": "băng cassette, băng từ",
+    "reading": "[カセット] テーブ",
+    "sinoVietnamese": "",
+    "example": "昔の懐かしい流行歌をカセットテープで聴きました。(Tôi đã nghe những bài hát xưa hoài niệm bằng băng cát-xét.)"
+  },
+  {
+    "word": "テープレコーダー",
+    "meaning": "máy ghi âm",
+    "reading": "テープレコーダー",
+    "sinoVietnamese": "",
+    "example": "懐かしいテープレコーダーで日本語の会話テープを再生しました。 (Tôi mở băng cassette hội thoại tiếng Nhật bằng chiếc máy cassette cũ.)"
+  },
+  {
+    "word": "テレビ",
+    "meaning": "máy thu hình, tivi",
+    "reading": "テレビ",
+    "sinoVietnamese": "",
+    "example": "晩ご飯を食べ終わった後、家族みんなで大画面のテレビを見ます。 (Sau khi ăn cơm tối xong, cả nhà tôi cùng quây quần xem tivi màn hình lớn.)"
+  },
+  {
+    "word": "ラジオ",
+    "meaning": "máy radio, đài phát thanh",
+    "reading": "ラジオ",
+    "sinoVietnamese": "",
+    "example": "車を運転しながら、お気に入りのラジオ番組を聴くのが好きです。 (Lúc lái xe, tôi thích nghe chương trình radio phát thanh yêu thích.)"
+  },
+  {
+    "word": "カメラ",
+    "meaning": "máy ảnh",
+    "reading": "カメラ",
+    "sinoVietnamese": "",
+    "example": "旅行の美しい風景を鮮明に残すために、一眼レフカメラを持参しました。 (Tôi mang theo chiếc máy ảnh cơ chuyên nghiệp để lưu giữ trọn vẹn cảnh đẹp chuyến đi.)"
+  },
+  {
+    "word": "コンピュータ",
+    "meaning": "máy vi tính, máy tính điện tử",
+    "reading": "コンピュータ",
+    "sinoVietnamese": "",
+    "example": "会社で毎日新しいコンピュータを使って仕事をしています。 (Tôi dùng máy tính mới để làm việc mỗi ngày ở công ty.)"
+  },
+  {
+    "word": "自動車",
+    "meaning": "xe hơi, xe ô tô",
+    "reading": "じどうしゃ",
+    "sinoVietnamese": "TỰ ĐỘNG XA",
+    "example": "日本の自動車は燃費が良くて安全性が高いことで世界的に有名です。 (Xe ô tô Nhật Bản nổi tiếng toàn cầu nhờ tiết kiệm nhiên liệu và an toàn cao.)"
+  },
+  {
+    "word": "机",
+    "meaning": "bàn học, bàn làm việc",
+    "reading": "つくえ",
+    "sinoVietnamese": "CƠ",
+    "example": "勉強が終わったら、机の上の消しゴムのカスをきれいに掃除します。 (Học bài xong, tôi dọn sạch vụn tẩy trên bàn làm việc cho gọn gàng.)"
+  },
+  {
+    "word": "いす",
+    "meaning": "chiếc ghế",
+    "reading": "いす",
+    "sinoVietnamese": "",
+    "example": "座り心地の良い木製のいすに腰掛けてコーヒーを飲みました。 (Ngồi trên chiếc ghế gỗ êm ái, tôi nhâm nhi tách cà phê ấm.)"
+  },
+  {
+    "word": "チョコレート",
+    "meaning": "kẹo sô-cô-la",
+    "reading": "チョコレート",
+    "sinoVietnamese": "",
+    "example": "勉強で疲れた頭をリフレッシュするために、甘いチョコレートを一粒食べます。 (Để xua tan cơn mệt mỏi khi học tập, tôi ngậm một viên kẹo sô-cô-la ngọt ngào.)"
+  },
+  {
+    "word": "コーヒー",
+    "meaning": "cà phê",
+    "reading": "コーヒー",
+    "sinoVietnamese": "",
+    "example": "朝一番に香ばしい挽きたてのホットコーヒーを飲むと目が覚めます。 (Sáng sớm uống một tách cà phê nóng mới xay thơm lừng giúp tôi tỉnh táo hẳn.)"
+  },
+  {
+    "word": "英語",
+    "meaning": "tiếng Anh",
+    "reading": "えいご",
+    "sinoVietnamese": "ANH NGỮ",
+    "example": "将来海外で働くために英語を勉強しています。 (Tôi đang học tiếng Anh để đi làm ở nước ngoài trong tương lai.)"
+  },
+  {
+    "word": "日本語",
+    "meaning": "tiếng Nhật",
+    "reading": "にほんご",
+    "sinoVietnamese": "NHẬT BẢN NGỮ",
+    "example": "日本で生活するために毎日日本語を一生懸命勉強しています。 (Tôi đang học tiếng Nhật chăm chỉ mỗi ngày để có thể sống ở Nhật Bản.)"
+  },
+  {
+    "word": "∼語",
+    "meaning": "tiếng ～, ngôn ngữ ～ (hậu tố ghép sau tên nước)",
+    "reading": "∼ご",
+    "sinoVietnamese": "NGỮ",
+    "example": "英語のほかに、日本語やフランス語も少し話せます。 (Ngoài tiếng Anh, tôi còn có thể nói được một chút tiếng Nhật và tiếng Pháp.)"
+  },
+  {
+    "word": "何",
+    "meaning": "cái gì",
+    "reading": "なん",
+    "sinoVietnamese": "HÀ",
+    "example": "その大きな箱の中に何が入っているのですか。 (Bên trong chiếc hộp lớn đó có gì?.)"
+  },
+  {
+    "word": "そう",
+    "meaning": "đúng vậy, như thế (từ dùng để xác nhận hoặc đồng ý)",
+    "reading": "そう",
+    "sinoVietnamese": "",
+    "example": "「明日は雨ですか。」「ええ、天気予報によるとそうですよ。」 (\"Ngày mai trời mưa à?\" \"Vâng, theo dự báo thời tiết thì đúng như thế đấy.\")"
+  },
+  {
+    "word": "違います。",
+    "meaning": "không, không phải",
+    "reading": "ちがいます。",
+    "sinoVietnamese": "VI",
+    "example": "いいえ、私の意見は少し違います。 (Không, ý kiến ​​của tôi hơi khác một chút.)"
+  },
+  {
+    "word": "そうですか",
+    "meaning": "thế à, vậy à (tiếp nhận thông tin)",
+    "reading": "そうですか",
+    "sinoVietnamese": "",
+    "example": "「明日は休みですよ」「そうですか、知らなかった」。(\"Ngày mai được nghỉ đấy\" \"Thế à, tôi không biết đấy\".)"
+  },
+  {
+    "word": "あのう",
+    "meaning": "xin lỗi, à ừm (từ đệm ngập ngừng)",
+    "reading": "あのう",
+    "sinoVietnamese": "",
+    "example": "あのう、駅へ行く道を教えていただけませんか。(Xin lỗi làm phiền, bạn có thể chỉ đường ra nhà ga cho tôi được không?)"
+  },
+  {
+    "word": "ほんの気持ちです",
+    "meaning": "chút lòng thành của tôi (câu nói khiêm tốn khi tặng quà)",
+    "reading": "ほんのきもちです",
+    "sinoVietnamese": "KHÍ TRÌ",
+    "example": "これ、旅行のお土産です。ほんの気持ちですが、どうぞ。 (Đây là quà lưu niệm chuyến du lịch. Chỉ là chút lòng thành thôi, xin mời bạn nhận cho.)"
+  },
+  {
+    "word": "どうぞ",
+    "meaning": "xin mời (mời ăn, mời vào, đưa đồ)",
+    "reading": "どうぞ",
+    "sinoVietnamese": "",
+    "example": "温かいお茶をどうぞお召し上がりください。(Xin mời bạn dùng tách trà ấm nóng nhé.)"
+  },
+  {
+    "word": "どうも",
+    "meaning": "cảm ơn / xin chào (cách nói ngắn gọn)",
+    "reading": "どうも",
+    "sinoVietnamese": "",
+    "example": "親切にしていただいて、どうもありがとうございます。 (Cảm ơn bạn rất nhiều vì lòng tốt của bạn.)"
+  },
+  {
+    "word": "[どうも] ありがとう[ございます]",
+    "meaning": "xin chân thành cảm ơn",
+    "reading": "[どうも] ありがとう[ございます]",
+    "sinoVietnamese": "",
+    "example": "手伝ってくれた友達に「どうもありがとうございます」と心からお礼を言いました。(Tôi chân thành cảm ơn người bạn đã giúp đỡ: \"Xin cảm ơn bạn rất nhiều\".)"
+  },
+  {
+    "word": "これから お世話になります",
+    "meaning": "từ nay rất mong được sự giúp đỡ của quý vị (nói khi mới đến làm việc/sinh sống)",
+    "reading": "これから おせわになります",
+    "sinoVietnamese": "THẾ THOẠI",
+    "example": "明日からこちらの部署で働くことになりました。これからお世話になります。 (Từ ngày mai tôi sẽ làm việc ở bộ phận này, từ nay rất mong được mọi người giúp đỡ.)"
+  },
+  {
+    "word": "こちらこそ よろしく",
+    "meaning": "chính tôi mới là người mong được giúp đỡ (đáp lại câu よろしくお願いします)",
+    "reading": "こちらこそ よろしく",
+    "sinoVietnamese": "",
+    "example": "「どうぞよろしくお願いします。」「こちらこそ、よろしくお願いします。」 (\"Rất mong được bạn giúp đỡ.\" \"Chính tôi mới là người mong được bạn giúp đỡ.\")"
+  }
+]

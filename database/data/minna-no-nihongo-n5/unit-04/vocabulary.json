@@ -1,0 +1,415 @@
+[
+  {
+    "word": "起きます",
+    "meaning": "thức dậy, dậy (mỗi sáng)",
+    "reading": "おきます",
+    "sinoVietnamese": "KHỞI",
+    "example": "毎朝6時にアラームの音で起きて、軽いストレッチをします。 (Mỗi sáng tôi thức dậy lúc 6 giờ theo tiếng chuông báo thức rồi tập dãn cơ nhẹ.)"
+  },
+  {
+    "word": "寝ます",
+    "meaning": "đi ngủ",
+    "reading": "ねます",
+    "sinoVietnamese": "TẨM",
+    "example": "夜更かしを避けて、毎日夜11時にはベッドに入って寝るようにしています。 (Tránh thức khuya, mỗi tối tôi đều cố gắng lên giường đi ngủ trước 11 giờ.)"
+  },
+  {
+    "word": "働きます",
+    "meaning": "làm việc, lao động",
+    "reading": "はたらきます",
+    "sinoVietnamese": "ĐỘNG",
+    "example": "東京の会社でシステムエンジニアとして働いています。(Tôi làm việc với vai trò là kỹ sư hệ thống tại công ty ở Tokyo.)"
+  },
+  {
+    "word": "休みます",
+    "meaning": "nghỉ ngơi, nghỉ phép",
+    "reading": "やすみます",
+    "sinoVietnamese": "HƯU",
+    "example": "日曜日は仕事を休んで、家で映画を見ながらのんびり過ごします。 (Chủ nhật tôi nghỉ làm, ở nhà xem phim thư giãn thảnh thơi.)"
+  },
+  {
+    "word": "勉強します",
+    "meaning": "học tập, trau dồi kiến thức",
+    "reading": "べんきょうします",
+    "sinoVietnamese": "MIỄN CƯỜNG",
+    "example": "日本語能力試験に合格するために、毎晩2時間集中して勉強します。 (Để đỗ kỳ thi JLPT, mỗi tối tôi đều tập trung học bài suốt 2 tiếng đồng hồ.)"
+  },
+  {
+    "word": "終わります",
+    "meaning": "kết thúc, xong xuôi (tự động từ: giờ học, cuộc họp)",
+    "reading": "おわります",
+    "sinoVietnamese": "CHUNG",
+    "example": "午後の日本語の授業は午後4時半に終わります。 (Tiết học tiếng Nhật buổi chiều sẽ kết thúc vào lúc 4 giờ rưỡi.)"
+  },
+  {
+    "word": "デパート",
+    "meaning": "trung tâm thương mại bách hóa",
+    "reading": "デパート",
+    "sinoVietnamese": "",
+    "example": "週末に家族と一緒に駅前の高級デパートへ買い物に行きました。 (Cuối tuần tôi cùng gia đình đi mua sắm tại trung tâm thương mại trước ga.)"
+  },
+  {
+    "word": "銀行",
+    "meaning": "ngân hàng",
+    "reading": "ぎんこう",
+    "sinoVietnamese": "NGÂN HÀNH",
+    "example": "家賃を振り込むために、お昼休みに近くの銀行の窓口へ行きました。 (Để chuyển khoản tiền nhà, tôi tranh thủ ra quầy giao dịch ngân hàng lúc nghỉ trưa.)"
+  },
+  {
+    "word": "郵便局",
+    "meaning": "bưu điện",
+    "reading": "ゆうびんきょく",
+    "sinoVietnamese": "BƯU TIỆN CỤC",
+    "example": "ベトナムの実家へ荷物を送るために、ダンボールを持って郵便局へ行きました。 (Mang theo thùng hàng ra bưu điện, tôi gửi bưu phẩm về cho gia đình ở Việt Nam.)"
+  },
+  {
+    "word": "図書館",
+    "meaning": "thư viện",
+    "reading": "としょかん",
+    "sinoVietnamese": "ĐỒ THƯ QUÁN",
+    "example": "週末は静かな市立図書館で読書をしたり専門書を借りたりします。 (Cuối tuần tôi ghé thư viện thành phố yên tĩnh để đọc và mượn sách chuyên ngành.)"
+  },
+  {
+    "word": "美術館",
+    "meaning": "bảo tàng mỹ thuật",
+    "reading": "びじゅつかん",
+    "sinoVietnamese": "MỸ THUẬT QUÁN",
+    "example": "上野公園の美術館で開かれている印象派の絵画展を見に行きました。 (Tôi đến bảo tàng mỹ thuật ở công viên Ueno ngắm triển lãm tranh trường phái ấn tượng.)"
+  },
+  {
+    "word": "電話番号",
+    "meaning": "điện thoại",
+    "reading": "でんわばんごう",
+    "sinoVietnamese": "ĐIỆN THOẠI PHIÊN HIỆU",
+    "example": "急な連絡のために、手帳に職場の電話番号をメモしておきました。 (Để tiện liên lạc lúc khẩn cấp, tôi ghi số điện thoại cơ quan vào sổ tay.)"
+  },
+  {
+    "word": "何番",
+    "meaning": "số mấy, số nào",
+    "reading": "なんばん",
+    "sinoVietnamese": "HÀ PHIÊN",
+    "example": "あなたの部屋の番号は何番ですか。(Phòng của bạn mang số mấy vậy?)"
+  },
+  {
+    "word": "今",
+    "meaning": "bây giờ, hiện tại",
+    "reading": "いま",
+    "sinoVietnamese": "KIM",
+    "example": "今は何時何分ですか。 (Bây giờ là mấy giờ và mấy phút?.)"
+  },
+  {
+    "word": "～時",
+    "meaning": "～ giờ",
+    "reading": "～じ",
+    "sinoVietnamese": "THỜI",
+    "example": "会議は午後2時から始まります。 (Cuộc họp bắt đầu lúc 2 giờ chiều.)"
+  },
+  {
+    "word": "～分",
+    "meaning": "～ phút (đơn vị thời gian)",
+    "reading": "～ふん / ～ぷん",
+    "sinoVietnamese": "PHÂN",
+    "example": "電車は八時十五分に出発します。(Tàu điện sẽ xuất phát lúc tám giờ mười lăm phút.)"
+  },
+  {
+    "word": "半",
+    "meaning": "rưỡi, một nửa (thời gian)",
+    "reading": "はん",
+    "sinoVietnamese": "BÁN",
+    "example": "毎朝七時半に家を出て学校へ行きます。(Mỗi sáng tôi rời nhà lúc bảy giờ rưỡi để đến trường.)"
+  },
+  {
+    "word": "何時",
+    "meaning": "mấy giờ",
+    "reading": "なんじ",
+    "sinoVietnamese": "HÀ THỜI",
+    "example": "明日の朝は何時に集合しますか。 (Sáng mai chúng ta sẽ gặp nhau lúc mấy giờ?.)"
+  },
+  {
+    "word": "何分",
+    "meaning": "mấy phút",
+    "reading": "なんぷん",
+    "sinoVietnamese": "HÀ PHÂN",
+    "example": "あと何分で電車が来ますか。 (Trong bao nhiêu phút tàu sẽ đến nơi?.)"
+  },
+  {
+    "word": "午前",
+    "meaning": "buổi sáng",
+    "reading": "ごぜん",
+    "sinoVietnamese": "NGỌ TIỀN",
+    "example": "午前の授業は9時から始まります。 (Lớp học buổi sáng bắt đầu lúc 9h.)"
+  },
+  {
+    "word": "午後",
+    "meaning": "buổi chiều",
+    "reading": "ごご",
+    "sinoVietnamese": "NGỌ HẬU",
+    "example": "午後は取引先へ打ち合わせに行きます。 (Vào buổi chiều, tôi sẽ đi họp với một đối tác kinh doanh.)"
+  },
+  {
+    "word": "朝",
+    "meaning": "buổi sáng",
+    "reading": "あさ",
+    "sinoVietnamese": "TRIÊU",
+    "example": "朝は空気が澄んでいて気持ちがいいです。 (Buổi sáng, không khí trong lành và dễ chịu.)"
+  },
+  {
+    "word": "昼",
+    "meaning": "ban ngày, buổi trưa",
+    "reading": "ひる",
+    "sinoVietnamese": "TRÚ",
+    "example": "昼は友達と一緒に学食で定食を食べます。 (Buổi trưa, tôi ăn một bữa theo thực đơn sẵn với bạn bè ở căng tin trường.)"
+  },
+  {
+    "word": "晩",
+    "meaning": "đêm, buổi tối",
+    "reading": "ばん",
+    "sinoVietnamese": "VÃN",
+    "example": "晩ご飯を食べた後、散歩をします。 (Ăn tối xong tôi sẽ đi dạo.)"
+  },
+  {
+    "word": "夜",
+    "meaning": "đêm, buổi tối",
+    "reading": "よる",
+    "sinoVietnamese": "DẠ",
+    "example": "夜の十時を過ぎると、近所の道路も静かになります。 (Quá 10 giờ đêm là đường sá quanh xóm bắt đầu trở nên vắng vẻ.)"
+  },
+  {
+    "word": "おととい",
+    "meaning": "hôm qua",
+    "reading": "おととい",
+    "sinoVietnamese": "",
+    "example": "おとといの夕方に久しぶりに実家の母親から元気な電話がありました。 (Chiều hôm kia tôi nhận được cuộc gọi hỏi thăm khỏe mạnh từ mẹ ở quê.)"
+  },
+  {
+    "word": "きのう",
+    "meaning": "hôm qua",
+    "reading": "きのう",
+    "sinoVietnamese": "",
+    "example": "きのうの休日は部屋の大掃除をして、要らないものを整理しました。 (Kỳ nghỉ hôm qua tôi đã tổng vệ sinh phòng ốc và dọn dẹp đồ không dùng.)"
+  },
+  {
+    "word": "きょう",
+    "meaning": "hôm nay",
+    "reading": "きょう",
+    "sinoVietnamese": "",
+    "example": "きょうは抜けるような青空が広がり、絶好の行楽日和になりました。 (Hôm nay trời xanh ngắt không một gợn mây, thời tiết hoàn hảo để đi dã ngoại.)"
+  },
+  {
+    "word": "あした",
+    "meaning": "ngày mai",
+    "reading": "あした",
+    "sinoVietnamese": "",
+    "example": "あしたは友達と映画を見に行きます。 (Ngày mai tôi sẽ đi xem phim với bạn bè.)"
+  },
+  {
+    "word": "あさって",
+    "meaning": "ngày mai",
+    "reading": "あさって",
+    "sinoVietnamese": "",
+    "example": "あさっては祝日なので学校が休みです。 (Ngày mai là ngày nghỉ lễ nên trường học sẽ đóng cửa.)"
+  },
+  {
+    "word": "けさ",
+    "meaning": "sáng nay",
+    "reading": "けさ",
+    "sinoVietnamese": "",
+    "example": "けさ、小鳥のさえずりを聞いて目が覚めました。(Sáng nay nghe tiếng chim líu lo, tôi đã thức giấc.)"
+  },
+  {
+    "word": "今晩",
+    "meaning": "tối nay, đêm nay",
+    "reading": "こんばん",
+    "sinoVietnamese": "KIM VÃN",
+    "example": "今晩は仕事が早く終わるので、家でゆっくり手料理を作ります。 (Tối nay được về sớm nên tôi sẽ thong thả tự nấu một bữa cơm tại nhà.)"
+  },
+  {
+    "word": "そちら",
+    "meaning": "phía đó, nơi đó",
+    "reading": "そちら",
+    "sinoVietnamese": "",
+    "example": "そちらの天気はどうですか。 (Thời tiết ở đó thế nào?.)"
+  },
+  {
+    "word": "休み",
+    "meaning": "ngày nghỉ, sự nghỉ ngơi",
+    "reading": "やすみ",
+    "sinoVietnamese": "HƯU",
+    "example": "今週の日曜日は仕事の休みなので、家でゆっくり休養を取ります。 (Chủ nhật tuần này là ngày nghỉ làm nên tôi sẽ ở nhà thảnh thơi dưỡng sức.)"
+  },
+  {
+    "word": "昼休み",
+    "meaning": "giờ nghỉ trưa",
+    "reading": "ひるやすみ",
+    "sinoVietnamese": "TRÚ HƯU",
+    "example": "昼休みに同僚と社員食堂で定食を食べながら談笑しました。 (Vào giờ nghỉ trưa, tôi cùng đồng nghiệp ăn cơm và trò chuyện ở nhà ăn công ty.)"
+  },
+  {
+    "word": "毎朝",
+    "meaning": "mỗi buổi sáng",
+    "reading": "まいあさ",
+    "sinoVietnamese": "MỖI TRIÊU",
+    "example": "毎朝起きたらまず窓を開けて新鮮な空気を部屋に入れます。 (Mỗi sáng thức dậy tôi đều mở toang cửa sổ để đón không khí trong lành vào phòng.)"
+  },
+  {
+    "word": "毎晩",
+    "meaning": "mỗi tối, hằng đêm",
+    "reading": "まいばん",
+    "sinoVietnamese": "MỖI VÃN",
+    "example": "就寝前の三十分間、今日覚えた単語の復習を毎晩欠かさず行っています。 (Ba mươi phút trước khi ngủ, tối nào tôi cũng kiên trì ôn lại những từ vựng đã học hôm nay.)"
+  },
+  {
+    "word": "毎日",
+    "meaning": "mỗi ngày, hàng ngày",
+    "reading": "まいにち",
+    "sinoVietnamese": "MỖI NHẬT",
+    "example": "毎日コツコツと日本語のシャドーイング練習を続けています。 (Ngày ngày tôi đều kiên trì luyện tập phương pháp nói đuổi Shadowing tiếng Nhật.)"
+  },
+  {
+    "word": "大変ですね",
+    "meaning": "vất vả quá nhỉ, gay go nhỉ",
+    "reading": "たいへんですね",
+    "sinoVietnamese": "ĐẠI BIẾN",
+    "example": "毎晩遅くまで残業ですか。それは大変ですね。(Tối nào cũng làm thêm đến muộn à? Như thế thì vất vả quá nhỉ.)"
+  },
+  {
+    "word": "ばんごうあんない",
+    "meaning": "dịch vụ giải đáp số điện thoại (tổng đài 104 của Nhật)",
+    "reading": "ばんごうあんない",
+    "sinoVietnamese": "",
+    "example": "相手の電話番号が分からないときは、104番の番号案内を利用します。 (Khi không biết số điện thoại của đối phương, tôi gọi tới dịch vụ giải đáp số điện thoại 104.)"
+  },
+  {
+    "word": "お問い合わせの番号",
+    "meaning": "số điện thoại quý khách vừa tra hỏi",
+    "reading": "おといあわせのばんご",
+    "sinoVietnamese": "VẤN HỢP PHIÊN HIỆU",
+    "example": "お問い合わせの番号をお調べしましたので、メモのご用意をお願いします。 (Chúng tôi đã tra được số điện thoại quý khách yêu cầu, xin mời quý khách chuẩn bị giấy bút ghi lại.)"
+  },
+  {
+    "word": "～を おねがいします",
+    "meaning": "làm ơn cho tôi ～ / nhờ bạn ～",
+    "reading": "～を おねがいします",
+    "sinoVietnamese": "",
+    "example": "のどが渇いたので、温かい緑茶を一杯おねがいします。 (Vì khát nước nên làm ơn cho tôi xin một tách trà xanh nóng ạ.)"
+  },
+  {
+    "word": "かしこまりました",
+    "meaning": "tôi đã hiểu rõ rồi (kính ngữ khi nhận lệnh từ cấp trên/khách)",
+    "reading": "かしこまりました",
+    "sinoVietnamese": "",
+    "example": "「アイスコーヒーを2つお願いします」「かしこまりました」 (Cho tôi 2 cà phê đá nhé. - Dạ vâng, tôi xin ghi nhận ngay ạ.)"
+  },
+  {
+    "word": "月曜日",
+    "meaning": "thứ hai (trong tuần)",
+    "reading": "げつようび",
+    "sinoVietnamese": "NGUYỆT DIỆU NHẬT",
+    "example": "週の始まりである月曜日の朝九時から、部署の定例ミーティングを開きます。 (Từ 9 giờ sáng thứ Hai đầu tuần, chúng tôi tiến hành buổi họp định kỳ của bộ phận.)"
+  },
+  {
+    "word": "火曜日",
+    "meaning": "thứ Ba",
+    "reading": "かようび",
+    "sinoVietnamese": "HỎA DIỆU NHẬT",
+    "example": "火曜日は燃えるゴミを出す日です。 (Thứ Ba là ngày bạn phải vứt rác đốt được.)"
+  },
+  {
+    "word": "水曜日",
+    "meaning": "thứ Tư",
+    "reading": "すいようび",
+    "sinoVietnamese": "THỦY DIỆU NHẬT",
+    "example": "水曜日の夜はジムで汗を流します。 (Tối thứ Tư, tôi tập luyện đổ mồ hôi ở phòng tập thể dục.)"
+  },
+  {
+    "word": "木曜日",
+    "meaning": "thứ Năm",
+    "reading": "もくようび",
+    "sinoVietnamese": "MỘC DIỆU NHẬT",
+    "example": "木曜日は図書館で本を借ります。 (Tôi mượn sách từ thư viện vào thứ năm.)"
+  },
+  {
+    "word": "金曜日",
+    "meaning": "thứ sáu",
+    "reading": "きんようび",
+    "sinoVietnamese": "KIM DIỆU NHẬT",
+    "example": "金曜日の仕事が終わるとほっとします。 (Tôi cảm thấy nhẹ nhõm sau giờ làm việc vào thứ Sáu.)"
+  },
+  {
+    "word": "土曜日",
+    "meaning": "thứ Bảy",
+    "reading": "どようび",
+    "sinoVietnamese": "THỔ DIỆU NHẬT",
+    "example": "土曜日は家族と買い物に行きます。 (Tôi đi mua sắm với gia đình vào thứ bảy.)"
+  },
+  {
+    "word": "日曜日",
+    "meaning": "Chủ Nhật",
+    "reading": "にちようび",
+    "sinoVietnamese": "NHẬT DIỆU NHẬT",
+    "example": "日曜日は公園で子供とサッカーをします。 (Vào Chủ nhật, tôi chơi bóng đá với các con ở công viên.)"
+  },
+  {
+    "word": "何曜日",
+    "meaning": "cái gì",
+    "reading": "なんようび",
+    "sinoVietnamese": "HÀ DIỆU NHẬT",
+    "example": "今日は何曜日ですか。水曜日です。 (Hôm nay là ngày gì. Hôm nay là thứ Tư.)"
+  },
+  {
+    "word": "～から",
+    "meaning": "từ ～ (thời gian, địa điểm)",
+    "reading": "～から",
+    "sinoVietnamese": "",
+    "example": "学校の授業は朝九時から始まります。(Tiết học ở trường bắt đầu từ chín giờ sáng.)"
+  },
+  {
+    "word": "～まで",
+    "meaning": "đến ～ (thời gian, địa điểm)",
+    "reading": "～まで",
+    "sinoVietnamese": "",
+    "example": "夕方五時まで図書館で勉強します。(Tôi học bài ở thư viện đến năm giờ chiều.)"
+  },
+  {
+    "word": "～と～",
+    "meaning": "～ và ～ (liệt kê toàn bộ các danh từ)",
+    "reading": "～と～",
+    "sinoVietnamese": "",
+    "example": "筆箱の中に赤と黒のボールペンを一本ずつ常備しています。 (Trong hộp bút của tôi luôn có sẵn một cây bút bi đỏ và một cây bút bi đen.)"
+  },
+  {
+    "word": "ペキン",
+    "meaning": "thành phố Bắc Kinh (Trung Quốc)",
+    "reading": "ペキン",
+    "sinoVietnamese": "",
+    "example": "来週、仕事で中国のペキンへ出張します。(Tuần sau tôi đi công tác ở thành phố Bắc Kinh Trung Quốc.)"
+  },
+  {
+    "word": "ロンドン",
+    "meaning": "thành phố Luân Đôn (London, Anh)",
+    "reading": "ロンドン",
+    "sinoVietnamese": "",
+    "example": "兄はイギリスのロンドンに留学しています。(Anh trai tôi đang đi du học ở thành phố Luân Đôn nước Anh.)"
+  },
+  {
+    "word": "バンコク",
+    "meaning": "thành phố Băng Cốc (Bangkok, Thái Lan)",
+    "reading": "バンコク",
+    "sinoVietnamese": "",
+    "example": "夏休みにタイのバンコクへ観光旅行に行きました。(Kỳ nghỉ hè tôi đã đi du lịch tới thành phố Băng Cốc Thái Lan.)"
+  },
+  {
+    "word": "ロサンゼルス",
+    "meaning": "thành phố Los Angeles (Mỹ)",
+    "reading": "ロサンゼルス",
+    "sinoVietnamese": "",
+    "example": "来月の長期休暇に、アメリカのロサンゼルスへ観光旅行に行く予定です。 (Vào kỳ nghỉ dài tháng sau, tôi dự định sẽ đi du lịch Los Angeles ở Mỹ.)"
+  },
+  {
+    "word": "えーと",
+    "meaning": "ừm, để tôi xem nào (câu đệm suy nghĩ)",
+    "reading": "えーと",
+    "sinoVietnamese": "",
+    "example": "「集合時間は何時でしたっけ」「えーと、確か朝八時です」。(\"Giờ tập trung là mấy giờ ấy nhỉ?\" \"Ừm để tôi xem nào, chắc là tám giờ sáng\".)"
+  }
+]

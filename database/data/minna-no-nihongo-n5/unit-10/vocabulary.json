@@ -1,0 +1,331 @@
+[
+  {
+    "word": "います",
+    "meaning": "có (người, động vật sống)",
+    "reading": "います",
+    "sinoVietnamese": "",
+    "example": "庭の青々とした芝生の上で可愛い子犬が元気に走り回っています。 (Trên thảm cỏ xanh mướt ngoài sân có chú cún con đang tung tăng chạy nhảy.)"
+  },
+  {
+    "word": "いろいろ「な」",
+    "meaning": "nhiều loại, đa dạng, phong phú",
+    "reading": "いろいろ「な」",
+    "sinoVietnamese": "",
+    "example": "駅前のデパートの地下には、いろいろな国の珍しいお菓子が並んでいます。 (Dưới tầng hầm bách hóa trước ga bày bán phong phú các loại bánh kẹo lạ từ nhiều nước.)"
+  },
+  {
+    "word": "男の人",
+    "meaning": "người đàn ông",
+    "reading": "おとこのひと",
+    "sinoVietnamese": "NAM NHÂN",
+    "example": "交番の前で親切そうな背の高い男の人が道を教えてくれました。 (Trước bốt cảnh sát, một người đàn ông cao ráo trông hiền từ đã chỉ đường cho tôi.)"
+  },
+  {
+    "word": "女の人",
+    "meaning": "người phụ nữ",
+    "reading": "おんなのひと",
+    "sinoVietnamese": "NỮ NHÂN",
+    "example": "受付の窓口で笑顔の素敵な女の人が丁寧に対応してくださいました。 (Tại quầy tiếp tân, một người phụ nữ với nụ cười rạng rỡ đã tiếp đón rất ân cần.)"
+  },
+  {
+    "word": "男の子",
+    "meaning": "cậu bé",
+    "reading": "おとこのこ",
+    "sinoVietnamese": "NAM TỬ",
+    "example": "元気な男の子が犬と一緒に広場を駆け回っています。 (Cậu bé hiếu động đang tung tăng chạy nhảy cùng chú chó trên bãi đất trống.)"
+  },
+  {
+    "word": "女の子",
+    "meaning": "cô gái",
+    "reading": "おんなのこ",
+    "sinoVietnamese": "NỮ TỬ",
+    "example": "赤いランドセルを背負った女の子が元気に小学校へ通っています。 (Bé gái đeo chiếc cặp màu đỏ tung tăng rảo bước đến trường tiểu học.)"
+  },
+  {
+    "word": "犬",
+    "meaning": "con chó",
+    "reading": "いぬ",
+    "sinoVietnamese": "KHUYỂN",
+    "example": "毎朝近所の公園で飼い犬の首輪を持って散歩をさせています。 (Mỗi sáng tôi đều dắt chú chó cưng đi dạo quanh công viên gần nhà.)"
+  },
+  {
+    "word": "猫",
+    "meaning": "con mèo",
+    "reading": "ねこ",
+    "sinoVietnamese": "MIÊU",
+    "example": "日当たりのいい縁側で丸くなって気持ちよさそうに猫が眠っています。 (Bên hiên nhà ngập tràn ánh nắng, chú mèo nằm cuộn tròn ngủ say sưa.)"
+  },
+  {
+    "word": "木",
+    "meaning": "cái cây",
+    "reading": "き",
+    "sinoVietnamese": "MỘC",
+    "example": "神社の境内には樹齢数百年を誇る立派な大木がそびえ立っています。 (Trong khuôn viên đền thờ sừng sững một cây đại thụ uy nghiêm hàng trăm năm tuổi.)"
+  },
+  {
+    "word": "物",
+    "meaning": "đồ vật, vật dụng",
+    "reading": "もの",
+    "sinoVietnamese": "VẬT",
+    "example": "机の上に大切な物を置き忘れないように、出かける前によく確認します。 (Trước khi ra ngoài tôi kiểm tra kỹ để không bỏ quên đồ vật quan trọng trên bàn.)"
+  },
+  {
+    "word": "フイルム",
+    "meaning": "phim",
+    "reading": "フイルム",
+    "sinoVietnamese": "",
+    "example": "古い一眼レフカメラに感度の高いモノクロフイルムを装填しました。 (Tôi lắp cuộn phim đen trắng độ nhạy sáng cao vào chiếc máy ảnh cơ cũ.)"
+  },
+  {
+    "word": "電池",
+    "meaning": "cục pin (đồng hồ, điều khiển)",
+    "reading": "でんち",
+    "sinoVietnamese": "ĐIỆN TRÌ",
+    "example": "エアコンのリモコンが効かなくなったので、新しい乾電池を入れました。 (Điều khiển điều hòa bị liệt nên tôi đã thay một cặp pin mới vào.)"
+  },
+  {
+    "word": "箱",
+    "meaning": "cái hộp, thùng các-tông",
+    "reading": "はこ",
+    "sinoVietnamese": "TƯƠNG",
+    "example": "頑丈な段ボールの箱に引っ越しの荷物をきれいに詰め込みました。 (Tôi xếp gọn gàng đồ đạc chuyển nhà vào những chiếc thùng các-tông cứng cáp.)"
+  },
+  {
+    "word": "スイッチ",
+    "meaning": "công tắc (bật/tắt điện)",
+    "reading": "スイッチ",
+    "sinoVietnamese": "",
+    "example": "部屋に入ってすぐに壁の電気のスイッチを入れました。(Vừa vào phòng tôi đã bật ngay công tắc điện trên tường.)"
+  },
+  {
+    "word": "冷蔵庫",
+    "meaning": "chiếc tủ lạnh",
+    "reading": "れいぞうこ",
+    "sinoVietnamese": "LÃNH TÀNG KHỐ",
+    "example": "スーパーで買ってきた新鮮な牛乳と卵を冷蔵庫にしまいました。 (Tôi cất sữa tươi và trứng mới mua từ siêu thị vào trong tủ lạnh.)"
+  },
+  {
+    "word": "テーブル",
+    "meaning": "bàn, bàn ăn",
+    "reading": "テーブル",
+    "sinoVietnamese": "",
+    "example": "家族みんなで温かい料理が並ぶテーブルを囲みます。(Cả gia đình quây quần bên chiếc bàn ăn bày những món nóng hổi.)"
+  },
+  {
+    "word": "ベッド",
+    "meaning": "chiếc giường ngủ",
+    "reading": "ベッド",
+    "sinoVietnamese": "",
+    "example": "羽毛布団を掛けたふかふかのベッドに入ると、すぐに眠りに落ちました。 (Nằm vào chiếc giường êm ái đắp chăn lông vũ ấm áp, tôi chìm vào giấc ngủ ngay.)"
+  },
+  {
+    "word": "棚",
+    "meaning": "kệ",
+    "reading": "たな",
+    "sinoVietnamese": "BẰNG",
+    "example": "部屋の隅に置いた木製の飾り棚にお気に入りの小物を並べました。 (Tôi xếp những món đồ lưu niệm xinh xắn lên chiếc kệ trang trí ở góc phòng.)"
+  },
+  {
+    "word": "ドア",
+    "meaning": "cửa",
+    "reading": "ドア",
+    "sinoVietnamese": "",
+    "example": "鍵を回して静かに玄関のドアを開けると、家族の笑顔が見えました。 (Vặn chìa khóa mở nhẹ cánh cửa chính, nụ cười của người thân đón chào tôi.)"
+  },
+  {
+    "word": "窓",
+    "meaning": "cửa sổ",
+    "reading": "まど",
+    "sinoVietnamese": "SONG",
+    "example": "窓の外を見ると、庭の木々に小鳥が集まってさえずっていました。 (Nhìn ra ngoài cửa sổ, đàn chim nhỏ đang ríu rít chuyền cành trong vườn.)"
+  },
+  {
+    "word": "ポスト",
+    "meaning": "hòm thư, thùng thư",
+    "reading": "ポスト",
+    "sinoVietnamese": "",
+    "example": "使いやすいポストのおかげで、毎日の生活がとても快適になりました。 (Nhờ hộp thư dễ sử dụng, cuộc sống hàng ngày của tôi đã trở nên thoải mái hơn rất nhiều.)"
+  },
+  {
+    "word": "ビル",
+    "meaning": "tòa nhà cao tầng",
+    "reading": "ビル",
+    "sinoVietnamese": "",
+    "example": "見上げるほど高い超高層ビルの最上階にある展望デッキを訪れました。 (Tôi lên đài quan sát trên tầng cao nhất của tòa nhà chọc trời cao chót vót.)"
+  },
+  {
+    "word": "喫茶店",
+    "meaning": "quán cà phê, quán giải khát",
+    "reading": "きっさてん",
+    "sinoVietnamese": "KHIẾT TRÀ ĐIẾM",
+    "example": "レトロな雰囲気の落ち着いた喫茶店で名物のプリンを味わいました。 (Tại quán cà phê mang phong vị cổ điển, tôi thưởng thức món bánh flan nức tiếng.)"
+  },
+  {
+    "word": "本屋",
+    "meaning": "cuốn sách",
+    "reading": "ほんや",
+    "sinoVietnamese": "BẢN ỐC",
+    "example": "週末に駅前の大型本屋の文芸書コーナーで新しい小説を探しました。 (Cuối tuần tôi đến khu văn học của nhà sách lớn trước ga tìm tiểu thuyết mới.)"
+  },
+  {
+    "word": "～屋",
+    "meaning": "cửa hàng ～, tiệm bán ～",
+    "reading": "～や",
+    "sinoVietnamese": "ỐC",
+    "example": "商店街の角にある焼きたてパン屋で、香ばしいクロワッサンを買いました。 (Tôi đã mua những chiếc bánh sừng bò thơm phức tại tiệm bánh mì ở góc phố mua sắm.)"
+  },
+  {
+    "word": "乗り場",
+    "meaning": "xe taxi",
+    "reading": "のりば",
+    "sinoVietnamese": "THỪA TRƯỜNG",
+    "example": "案内板を確認して、空港行きのリムジンバス乗り場へ向かいました。 (Xem bảng chỉ dẫn, tôi rảo bước ra đúng điểm đón xe buýt đi sân bay.)"
+  },
+  {
+    "word": "県",
+    "meaning": "tỉnh",
+    "reading": "けん",
+    "sinoVietnamese": "HUYỆN",
+    "example": "雄大な山々と美しい湖が広がる長野県で爽やかな夏を過ごしました。 (Tôi trải qua mùa hè mát lành ở tỉnh Nagano nơi có núi non hùng vĩ và hồ nước trong.)"
+  },
+  {
+    "word": "上",
+    "meaning": "bên trên, phía trên",
+    "reading": "うえ",
+    "sinoVietnamese": "THƯỢNG",
+    "example": "机の上に教科書とノートを広げて勉強します。(Tôi mở sách vở trên mặt bàn để học bài.)"
+  },
+  {
+    "word": "下",
+    "meaning": "dưới, dưới, bên dưới",
+    "reading": "した",
+    "sinoVietnamese": "HẠ",
+    "example": "強い日差しを避けるために、公園の大きな木の下の木陰で休みました。 (Tránh nắng gắt, tôi ngồi nghỉ dưới bóng râm của tán cây to trong công viên.)"
+  },
+  {
+    "word": "前",
+    "meaning": "phía trước, trước",
+    "reading": "まえ",
+    "sinoVietnamese": "TIỀN",
+    "example": "駅の正面口の前で友達と10時に待ち合わせをしています。 (Tôi hẹn gặp bạn lúc 10 giờ ở trước cổng chính của nhà ga.)"
+  },
+  {
+    "word": "うしろ",
+    "meaning": "trở lại, đằng sau",
+    "reading": "うしろ",
+    "sinoVietnamese": "",
+    "example": "映画館の中央より少しうしろの席でスクリーン全体を見渡しました。 (Ngồi hàng ghế hơi lùi về phía sau trong rạp, tôi bao quát trọn vẹn màn ảnh.)"
+  },
+  {
+    "word": "右",
+    "meaning": "bên phải, phía bên phải",
+    "reading": "みぎ",
+    "sinoVietnamese": "HỮU",
+    "example": "駅の改札口を出て右の方向にまっすぐ進むとバス停に着きます。 (Qua cửa soát vé rẽ sang hướng tay phải đi thẳng là đến trạm xe buýt.)"
+  },
+  {
+    "word": "左",
+    "meaning": "bên trái, phía bên trái",
+    "reading": "ひだり",
+    "sinoVietnamese": "TẢ",
+    "example": "交番の手前を左に折れると、閑静な住宅街が広がっています。 (Rẽ sang trái ngay trước bốt cảnh sát là khu dân cư yên tĩnh hiện ra.)"
+  },
+  {
+    "word": "中",
+    "meaning": "trong, bên trong",
+    "reading": "なか",
+    "sinoVietnamese": "TRUNG",
+    "example": "引き出しの中に大切な印鑑と預金通帳を大事にしまっておきました。 (Tôi cất giữ con dấu quý và sổ tiết kiệm cẩn thận vào bên trong ngăn kéo bàn.)"
+  },
+  {
+    "word": "外",
+    "meaning": "bên ngoài",
+    "reading": "そと",
+    "sinoVietnamese": "NGOẠI",
+    "example": "部屋の換気のために窓を全開にして、外の新鮮な空気を取り入れました。 (Tôi mở toang cửa sổ phòng cho thoáng khí đón làn gió mát ngoài trời ùa vào.)"
+  },
+  {
+    "word": "隣",
+    "meaning": "bên cạnh, sát vách (cùng chủng loại hoặc ngay liền kề)",
+    "reading": "となり",
+    "sinoVietnamese": "LÂN",
+    "example": "私の部屋のすぐ隣の部屋には、大学の同級生が住んでいます。 (Ngay phòng bên cạnh phòng tôi là một người bạn cùng lớp đại học đang ở.)"
+  },
+  {
+    "word": "近く",
+    "meaning": "gần, lân cận",
+    "reading": "ちかく",
+    "sinoVietnamese": "CẬN",
+    "example": "自宅の近くを流れる小さな川のほとりを毎朝ジョギングしています。 (Mỗi sáng tôi đều chạy bộ thể dục dọc bờ con sông nhỏ gần nhà.)"
+  },
+  {
+    "word": "間",
+    "meaning": "giữa, trong số",
+    "reading": "あいだ",
+    "sinoVietnamese": "GIAN",
+    "example": "授業と授業の間の短い休憩時間に、友達と楽しく談笑しました。 (Trong giờ giải lao ngắn ngủi giữa hai tiết học, tôi rôm rả trò chuyện với bạn bè.)"
+  },
+  {
+    "word": "～や～など",
+    "meaning": "như là ～ và ～, vân vân (liệt kê)",
+    "reading": "～や～など",
+    "sinoVietnamese": "",
+    "example": "机の上に本やペンなどがあります。(Trên bàn có sách, bút, vân vân.)"
+  },
+  {
+    "word": "いちばん～",
+    "meaning": "nhất ～, số một (so sánh cao nhất)",
+    "reading": "いちばん～",
+    "sinoVietnamese": "",
+    "example": "学年全体の中で、彼が一番数学の成績が優秀です。 (Trong toàn khối, cậu ấy là người có thành tích môn toán xuất sắc nhất.)"
+  },
+  {
+    "word": "～段目",
+    "meaning": "ngăn thứ ～, tầng thứ ～ (kệ, tủ)",
+    "reading": "～だんめ",
+    "sinoVietnamese": "ĐOẠN MỤC",
+    "example": "本棚の二段目にお気に入りの小説を並べました。(Tôi xếp những cuốn tiểu thuyết yêu thích vào tầng thứ hai của giá sách.)"
+  },
+  {
+    "word": "「どうも」すみません。",
+    "meaning": "xin cảm ơn bạn rất nhiều / thành thật xin lỗi",
+    "reading": "「どうも」すみません。",
+    "sinoVietnamese": "",
+    "example": "重たいスーツケースを階段の上まで運んでくださり、どうもすみません。 (Cảm ơn bạn rất nhiều vì đã giúp tôi khiêng chiếc vali nặng lên tận đầu cầu thang.)"
+  },
+  {
+    "word": "チリソース",
+    "meaning": "tương ớt",
+    "reading": "チリソース",
+    "sinoVietnamese": "",
+    "example": "フライドポテトに少し辛いチリソースをつけて食べました。 (Tôi chấm khoai tây chiên với một chút tương ớt cay cay.)"
+  },
+  {
+    "word": "奥",
+    "meaning": "phía trong cùng, tận sâu bên trong",
+    "reading": "奥",
+    "sinoVietnamese": "ÁO",
+    "example": "クローゼットの奥から、昔着ていた懐かしい冬用のコートを取り出しました。 (Từ tận sâu trong tủ quần áo, tôi lấy ra chiếc áo khoác mùa đông thân quen đã mặc ngày xưa.)"
+  },
+  {
+    "word": "スパイス コーナー",
+    "meaning": "quầy gia vị, góc bán gia vị trong siêu thị",
+    "reading": "スパイス コーナー",
+    "sinoVietnamese": "",
+    "example": "スーパーのスパイスコーナーで、本格的なカレーを作るための香辛料を選びました。 (Tại quầy gia vị của siêu thị, tôi đã chọn các loại hương liệu để nấu món cà ri chuẩn vị.)"
+  },
+  {
+    "word": "東京ディズニーランド",
+    "meaning": "công viên Tokyo Disneyland",
+    "reading": "東京ディズニーランド",
+    "sinoVietnamese": "ĐÔNG KINH",
+    "example": "東京ディズニーランドにはたくさんの観光客が訪れていて賑やかです。 (Tokyo Disneyland là một nơi sôi động với nhiều khách du lịch ghé thăm.)"
+  },
+  {
+    "word": "スーパー",
+    "meaning": "siêu thị (cửa hàng bách hóa)",
+    "reading": "スーパー",
+    "sinoVietnamese": "",
+    "example": "駅前のスーパーで新鮮な果物と野菜を買いました。(Tôi đã mua rau quả tươi ở siêu thị trước nhà ga.)"
+  }
+]

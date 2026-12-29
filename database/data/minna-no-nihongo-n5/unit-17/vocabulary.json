@@ -1,0 +1,254 @@
+[
+  {
+    "word": "覚えます",
+    "meaning": "ghi nhớ, học thuộc",
+    "reading": "おぼえます",
+    "sinoVietnamese": "GIÁC",
+    "example": "毎日寝る前の15分間を使って、新しい英単語を10個ずつ覚えます。 (Mỗi tối tôi dành 15 phút trước khi đi ngủ để học thuộc 10 từ vựng mới.)"
+  },
+  {
+    "word": "忘れます",
+    "meaning": "quên (đồ vật, ký ức)",
+    "reading": "わすれます",
+    "sinoVietnamese": "VONG",
+    "example": "電車の荷物棚の上に大切な書類が入ったカバンを忘れてしまいました。 (Tôi lỡ để quên chiếc cặp đựng tài liệu quan trọng trên giá hành lý của tàu điện.)"
+  },
+  {
+    "word": "なくします",
+    "meaning": "làm mất, đánh mất",
+    "reading": "なくします",
+    "sinoVietnamese": "",
+    "example": "買い物の途中で家の鍵をなくしてしまい、大家さんに開けてもらいました。 (Đang đi mua sắm thì đánh mất chìa khóa nhà nên tôi phải nhờ chủ nhà mở cửa hộ.)"
+  },
+  {
+    "word": "払います",
+    "meaning": "trả tiền, thanh toán (tiền mặt, hóa đơn)",
+    "reading": "はらいます",
+    "sinoVietnamese": "PHẤT",
+    "example": "月末にコンビニのレジで電気代と水道代の料金をまとめて払いました。 (Cuối tháng tôi ra quầy thanh toán cửa hàng tiện lợi nộp trọn gói tiền điện nước.)"
+  },
+  {
+    "word": "返します",
+    "meaning": "trả lại (đồ đã mượn, tiền vay)",
+    "reading": "かえします",
+    "sinoVietnamese": "PHẢN",
+    "example": "図書館から借りていた本を、返却期限の前にきちんとカウンターへ返しました。 (Tôi đã mang trả những cuốn sách mượn từ thư viện về đúng quầy trước kỳ hạn.)"
+  },
+  {
+    "word": "出かけます",
+    "meaning": "ra ngoài, đi ra ngoài có việc",
+    "reading": "でかけます",
+    "sinoVietnamese": "XUẤT",
+    "example": "天気がとてもいいので、お気に入りの靴を履いて散歩に出かけました。 (Trời đẹp nên tôi xỏ đôi giày yêu thích rồi thảnh thơi ra ngoài đi dạo.)"
+  },
+  {
+    "word": "脱ぎます",
+    "meaning": "cởi (quần áo, giày dép: 靴を脱ぐ)",
+    "reading": "ぬぎます",
+    "sinoVietnamese": "THOÁT",
+    "example": "日本の住宅に上がるときは、必ず玄関で靴を脱いでスリッパを履きます。 (Khi bước vào nhà ở Nhật, ta luôn cởi giày ở bậc thềm rồi mới xỏ dép đi trong nhà.)"
+  },
+  {
+    "word": "持って行きます",
+    "meaning": "mang theo đi (từ đây đến nơi khác)",
+    "reading": "もっていきます",
+    "sinoVietnamese": "TRÌ HÀNH",
+    "example": "午後から雨が降る予報なので、折りたたみ傘をカバンに入れて持って行きます。 (Dự báo chiều nay trời mưa nên tôi nhét chiếc ô gấp vào ba lô mang theo.)"
+  },
+  {
+    "word": "持って来ます",
+    "meaning": "mang lại đây (từ nơi khác đến)",
+    "reading": "もってきます",
+    "sinoVietnamese": "TRÌ LAI",
+    "example": "明日の日本語の授業には、必ず辞書と教科書を持って来てください。 (Trong tiết học tiếng Nhật ngày mai, các bạn nhớ mang theo từ điển và sách giáo khoa nhé.)"
+  },
+  {
+    "word": "心配します",
+    "meaning": "lo lắng, bồn chồn",
+    "reading": "しんぱいします",
+    "sinoVietnamese": "TÂM PHỐI",
+    "example": "初めての一人暮らしで、両親が健康や食事のことをとても心配しています。 (Lần đầu sống xa nhà tự lập, bố mẹ ở quê rất lo lắng cho sức khỏe và ăn uống của tôi.)"
+  },
+  {
+    "word": "残業します",
+    "meaning": "làm thêm giờ, tăng ca ngoài giờ",
+    "reading": "ざんぎょうします",
+    "sinoVietnamese": "TÀN NGHIỆP",
+    "example": "月末の決算処理で仕事が山積みだったので、夜の九時まで残業しました。 (Cuối tháng công việc quyết toán sổ sách dồn ứ nên tôi phải làm thêm giờ đến 9 giờ tối.)"
+  },
+  {
+    "word": "出張します",
+    "meaning": "đi công tác xa nhà",
+    "reading": "しゅっちょうします",
+    "sinoVietnamese": "XUẤT TRƯƠNG",
+    "example": "来週の月曜日から三日間の日程で、大阪支社へ出張することになりました。 (Tôi vừa nhận lịch đi công tác tại chi nhánh Osaka trong ba ngày từ thứ Hai tuần tới.)"
+  },
+  {
+    "word": "「薬を」飲みます",
+    "meaning": "uống thuốc",
+    "reading": "[くすりを] のみます",
+    "sinoVietnamese": "DƯỢC ẨM",
+    "example": "朝ご飯に美味しいパンと牛乳を「薬を」飲みます。 (Đối với bữa sáng, tôi uống bánh mì và sữa thơm ngon như “liều thuốc” của mình.)"
+  },
+  {
+    "word": "「あふろに」入ります",
+    "meaning": "tắm bồn (ngâm mình trong bồn nước ấm)",
+    "reading": "[おふろに] はいります",
+    "sinoVietnamese": "NHẬP",
+    "example": "寒い冬の夜は、温かいお風呂にゆっくり入って体の芯まで温まります。 (Vào những đêm mùa đông giá rét, tôi ngâm mình thong thả trong bồn tắm nước ấm cho ấm người.)"
+  },
+  {
+    "word": "大切 [な]",
+    "meaning": "quan trọng, quý giá",
+    "reading": "たいせつ",
+    "sinoVietnamese": "ĐẠI THIẾT",
+    "example": "健康は何よりも大切ですから、無理をしないでください。(Sức khỏe là quan trọng hơn bất cứ thứ gì, nên xin đừng làm việc quá sức.)"
+  },
+  {
+    "word": "大丈夫 [な]",
+    "meaning": "không sao, ổn thỏa, an toàn",
+    "reading": "だいじょうぶ",
+    "sinoVietnamese": "ĐẠI TRƯỢNG PHU",
+    "example": "「怪我はありませんか」「はい、大丈夫です、ご心配なく」。(\"Bạn có bị thương không?\" \"Dạ vâng, tôi không sao ổn cả, xin đừng lo lắng\".)"
+  },
+  {
+    "word": "危ない",
+    "meaning": "nguy hiểm",
+    "reading": "あぶない",
+    "sinoVietnamese": "NGUY",
+    "example": "交通量の多い交差点を赤信号で渡るのは非常に危ないです。 (Băng qua ngã tư đông đúc xe cộ khi đèn đỏ là điều cực kỳ nguy hiểm.)"
+  },
+  {
+    "word": "問題",
+    "meaning": "câu hỏi bài tập, vấn đề cần giải quyết",
+    "reading": "もんだい",
+    "sinoVietnamese": "VẤN ĐỀ",
+    "example": "試験用紙に書かれた長文の読解問題を、制限時間内に落ち着いて解いた。 (Tôi bình tĩnh giải quyết các câu hỏi đọc hiểu văn bản dài trên đề thi trong thời gian quy định.)"
+  },
+  {
+    "word": "答え",
+    "meaning": "câu trả lời, đáp án",
+    "reading": "こたえ",
+    "sinoVietnamese": "ĐÁP",
+    "example": "先生の質問に対して、自分の考えを整理してから正しい答えを述べました。 (Trước câu hỏi của thầy giáo, tôi sắp xếp lại suy nghĩ rồi nêu ra đáp án chính xác.)"
+  },
+  {
+    "word": "禁煙",
+    "meaning": "cấm hút thuốc lá (khu vực không khói thuốc)",
+    "reading": "きんえん",
+    "sinoVietnamese": "CẤM YÊN",
+    "example": "駅のホームや車内は全席禁煙ですので、加熱式たばこもご遠慮ください。 (Toàn bộ sân ga và trên tàu đều cấm hút thuốc nên xin vui lòng không hút cả thuốc lá điện tử.)"
+  },
+  {
+    "word": "健康保険証",
+    "meaning": "thẻ, quân bài",
+    "reading": "[けんこう] ほけんしょう",
+    "sinoVietnamese": "KIỆN KHANG BẢO HIỂM CHỨNG",
+    "example": "使いやすい健康保険証のおかげで、毎日の生活がとても快適になりました。 (Thẻ bảo hiểm y tế dễ sử dụng đã giúp cuộc sống hàng ngày của tôi thoải mái hơn rất nhiều.)"
+  },
+  {
+    "word": "風",
+    "meaning": "cơn gió",
+    "reading": "かぜ",
+    "sinoVietnamese": "PHONG",
+    "example": "爽やかな秋の風が吹いて、気持ちがいいです。 (Gió thu mát lành thổi qua làm tinh thần thật sảng khoái.)"
+  },
+  {
+    "word": "熱",
+    "meaning": "sốt cao, cơn sốt",
+    "reading": "ねつ",
+    "sinoVietnamese": "NHIỆT",
+    "example": "体温計で測ったら三十八度五分の高い熱があったので、病院へ直行した。 (Đo bằng nhiệt kế thấy sốt cao tới 38 độ 5 nên tôi đã đi thẳng đến bệnh viện.)"
+  },
+  {
+    "word": "病気",
+    "meaning": "bệnh tật, ốm đau",
+    "reading": "びょうき",
+    "sinoVietnamese": "BỆNH KHÍ",
+    "example": "風邪などの重い病気にかからないよう、手洗いとうがいを徹底しています。 (Để không bị mắc các chứng bệnh nặng như cảm cúm, tôi triệt để rửa tay và súc miệng.)"
+  },
+  {
+    "word": "薬",
+    "meaning": "thuốc chữa bệnh, dược phẩm",
+    "reading": "くすり",
+    "sinoVietnamese": "DƯỢC",
+    "example": "食後に医師から処方された胃腸薬を、白湯と一緒にしっかり飲みました。 (Sau bữa ăn, tôi uống thuốc dạ dày do bác sĩ kê đơn cùng với một cốc nước ấm.)"
+  },
+  {
+    "word": "[お]ふろ",
+    "meaning": "bồn tắm kiểu Nhật",
+    "reading": "[お]ふろ",
+    "sinoVietnamese": "",
+    "example": "毎日疲れて帰宅した後は、お風呂に浸かってリラックスするのが日課です。 (Sau một ngày mệt mỏi về nhà, ngâm mình trong bồn tắm để thư giãn là thói quen hàng ngày của tôi.)"
+  },
+  {
+    "word": "上着",
+    "meaning": "áo khoác ngoài, áo ngoài",
+    "reading": "うわぎ",
+    "sinoVietnamese": "THƯỢNG TRỨ",
+    "example": "外に出ると風が肌寒かったので、ハンガーから厚手の上着を取って羽織った。 (Bước ra ngoài thấy gió lạnh buốt nên tôi lấy chiếc áo khoác dày trên móc mặc vào.)"
+  },
+  {
+    "word": "下着",
+    "meaning": "đồ lót, áo lót mặc sát cơ thể",
+    "reading": "したぎ",
+    "sinoVietnamese": "HẠ TRỨ",
+    "example": "汗をたくさん吸い取るように、綿百パーセントの肌触りの良い下着を着用している。 (Để thấm hút mồ hôi tốt, tôi luôn mặc đồ lót 100% cotton mềm mại.)"
+  },
+  {
+    "word": "２、３日",
+    "meaning": "vài ngày",
+    "reading": "２、３にち",
+    "sinoVietnamese": "NHẬT",
+    "example": "２３日の予定をカレンダーにしっかりと書き込みました。 (Tôi đảm bảo viết kế hoạch của mình cho ngày 23 trên lịch của mình.)"
+  },
+  {
+    "word": "２、３～",
+    "meaning": "vài ba ～ (ngày, lần...)",
+    "reading": "に、さん",
+    "sinoVietnamese": "",
+    "example": "風邪気味なので、家で二、三日ゆっくり休養を取ります。(Vì hơi bị cảm nên tôi sẽ nghỉ ngơi dưỡng sức ở nhà vài ba ngày.)"
+  },
+  {
+    "word": "～までに",
+    "meaning": "trước mốc thời gian ～ (hạn chót hoàn thành)",
+    "reading": "～までに",
+    "sinoVietnamese": "",
+    "example": "取引先に送る見積書は、明日の夕方五時までに必ず作成してください。 (Bản báo giá gửi đối tác, anh nhất định phải hoàn thiện trước 5 giờ chiều mai nhé.)"
+  },
+  {
+    "word": "ですから",
+    "meaning": "vì vậy, do đó (liên từ nối vế nguyên nhân - kết quả)",
+    "reading": "ですから",
+    "sinoVietnamese": "",
+    "example": "明日は台風が接近する見込みです。ですから、不要不急の外出は控えてください。 (Ngày mai dự kiến bão sẽ đổ bộ. Do đó, quý vị hãy hạn chế ra ngoài khi không cần thiết.)"
+  },
+  {
+    "word": "どうしましたか",
+    "meaning": "bạn bị làm sao thế? / có chuyện gì xảy ra thế?",
+    "reading": "どうしましたか",
+    "sinoVietnamese": "",
+    "example": "同僚がつらそうに顔をしかめていたので、「どうしましたか」と声をかけた。 (Thấy đồng nghiệp nhăn mặt có vẻ đau đớn, tôi liền hỏi thăm: \"Bạn bị làm sao thế?\")"
+  },
+  {
+    "word": "[～が] いたいです",
+    "meaning": "bị đau ở [bộ phận cơ thể]",
+    "reading": "[～が] いたいです",
+    "sinoVietnamese": "",
+    "example": "昨日硬いものを噛んだ拍子に、右の奥歯がズキズキと痛いです。 (Hôm qua lúc nhai phải đồ cứng, răng hàm bên phải của tôi đau nhức buốt.)"
+  },
+  {
+    "word": "のど",
+    "meaning": "cổ họng",
+    "reading": "のど",
+    "sinoVietnamese": "",
+    "example": "乾燥した部屋に長時間いたせいで、のどがイガイガして声がかすれてしまった。 (Ở trong phòng khô hanh suốt nhiều giờ khiến cổ họng tôi rát ngứa và khản cả giọng.)"
+  },
+  {
+    "word": "おだいじに",
+    "meaning": "chúc bạn mau chóng bình phục (lời dặn dò người đang bị ốm)",
+    "reading": "おだいじに",
+    "sinoVietnamese": "",
+    "example": "体調を崩して早退する同僚に、「無理をせず、お大事にね」と声をかけた。 (Đồng nghiệp bị ốm phải xin về sớm, tôi gửi lời dặn dò: \"Đừng ráng sức nhé, chúc bạn mau khỏe!\")"
+  }
+]

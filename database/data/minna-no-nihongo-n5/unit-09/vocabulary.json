@@ -1,0 +1,331 @@
+[
+  {
+    "word": "分かります",
+    "meaning": "hiểu rõ, nắm bắt được",
+    "reading": "わかります",
+    "sinoVietnamese": "PHÂN",
+    "example": "先生のわかりやすい説明のおかげで、難しい文法の使い方がよく分かりました。 (Nhờ lời giảng dễ hiểu của thầy, tôi đã nắm rất rõ cách dùng ngữ pháp khó.)"
+  },
+  {
+    "word": "嫌いな",
+    "meaning": "ghét, không thích",
+    "reading": "きらいな",
+    "sinoVietnamese": "HIỀM",
+    "example": "子供のころは苦いピーマンやゴーヤが嫌いでしたが、今は食べられます。 (Hồi bé tôi rất ghét vị đắng của ớt chuông và mướp đắng, nhưng giờ đã ăn được.)"
+  },
+  {
+    "word": "好きな",
+    "meaning": "yêu thích, ưa chuộng",
+    "reading": "すきな",
+    "sinoVietnamese": "HẢO",
+    "example": "休日は私の大好きなクラシック音楽を聴きながら部屋で読書をします。 (Ngày nghỉ tôi thường ở phòng đọc sách và nghe dòng nhạc cổ điển mà mình yêu thích.)"
+  },
+  {
+    "word": "あります",
+    "meaning": "có (sự kiện, đồ vật, cuộc hẹn)",
+    "reading": "あります",
+    "sinoVietnamese": "",
+    "example": "日曜日に大学の講堂でスピーチ大会があります。(Chủ nhật có cuộc thi hùng biện được tổ chức ở giảng đường đại học.)"
+  },
+  {
+    "word": "上手な",
+    "meaning": "giỏi giang, khéo léo",
+    "reading": "じょうずな",
+    "sinoVietnamese": "THƯỢNG THỦ",
+    "example": "彼女は箸の使い方がとても上手で、魚を骨まできれいに食べます。 (Cô ấy dùng đũa rất khéo léo, gắp thịt cá sạch bong không sót chiếc xương.)"
+  },
+  {
+    "word": "下手な",
+    "meaning": "kém cỏi, vụng về, dở",
+    "reading": "へたな",
+    "sinoVietnamese": "HẠ THỦ",
+    "example": "私は歌が下手なので人前で歌うのが恥ずかしいです。(Tôi hát rất dở nên thấy ngại khi hát trước mặt mọi người.)"
+  },
+  {
+    "word": "料理",
+    "meaning": "món ăn, việc nấu nướng",
+    "reading": "りょうり",
+    "sinoVietnamese": "LIỆU LÝ",
+    "example": "母から直伝で教わった伝統的なベトナム料理を友達に振る舞いました。 (Tôi đã trổ tài nấu những món ăn Việt Nam truyền thống học từ mẹ để chiêu đãi bạn bè.)"
+  },
+  {
+    "word": "飲み物",
+    "meaning": "đồ uống, thức uống",
+    "reading": "のみもの",
+    "sinoVietnamese": "ẨM VẬT",
+    "example": "パーティーのテーブルに冷たいジュースやお茶など様々な飲み物を用意しました。 (Trên bàn tiệc đã chuẩn bị sẵn nhiều loại thức uống như nước ngọt và trà mát.)"
+  },
+  {
+    "word": "スポーツ",
+    "meaning": "thể dục thể thao",
+    "reading": "スポーツ",
+    "sinoVietnamese": "",
+    "example": "健康な体を維持するために、週末にテニスなどのスポーツを楽しんでいます。 (Để duy trì cơ thể dẻo dai khỏe mạnh, cuối tuần tôi hay chơi thể thao như quần vợt.)"
+  },
+  {
+    "word": "野球",
+    "meaning": "môn bóng chày",
+    "reading": "やきゅう",
+    "sinoVietnamese": "DÃ CẦU",
+    "example": "春の甲子園のグラウンドで高校生たちが熱い野球の試合を繰り広げました。 (Trên sân bóng Koshien mùa xuân, các nam sinh cấp ba thi đấu bóng chày nảy lửa.)"
+  },
+  {
+    "word": "ダンス",
+    "meaning": "khiêu vũ, nhảy múa",
+    "reading": "ダンス",
+    "sinoVietnamese": "",
+    "example": "リズム感あふれる軽快な音楽に合わせてヒップホップダンスを踊りました。 (Hòa theo nhịp điệu âm nhạc sôi động, họ nhảy điệu nhảy hip-hop rất điêu luyện.)"
+  },
+  {
+    "word": "音楽",
+    "meaning": "âm nhạc",
+    "reading": "おんがく",
+    "sinoVietnamese": "ÂM LẠC",
+    "example": "疲れた夜に心地よいジャズの音楽を聴くと、心が深く癒やされます。 (Vào những đêm mệt mỏi, lắng nghe điệu nhạc Jazz êm ái tâm hồn tôi được vỗ về.)"
+  },
+  {
+    "word": "歌",
+    "meaning": "bài hát",
+    "reading": "うた",
+    "sinoVietnamese": "CA",
+    "example": "母が幼いころに子守唄として歌ってくれた懐かしい歌を思い出しました。 (Tôi bồi hồi nhớ lại khúc ca ru êm dịu mà mẹ từng hát thời thơ bé.)"
+  },
+  {
+    "word": "クラシック",
+    "meaning": "nhạc cổ điển",
+    "reading": "クラシック",
+    "sinoVietnamese": "",
+    "example": "読書をしながら、優雅なモーツァルトのクラシック音楽に耳を傾けました。 (Vừa đọc sách, tôi vừa lắng nghe những khúc nhạc cổ điển thanh tao của Mozart.)"
+  },
+  {
+    "word": "ジャズ",
+    "meaning": "nhạc jazz",
+    "reading": "ジャズ",
+    "sinoVietnamese": "",
+    "example": "薄暗い店内に響くサックスとピアノの情緒あるジャズを楽しみました。 (Tôi say sưa thưởng thức giai điệu Jazz da diết của kèn saxophone và dương cầm.)"
+  },
+  {
+    "word": "コンサート",
+    "meaning": "buổi hòa nhạc",
+    "reading": "コンサート",
+    "sinoVietnamese": "",
+    "example": "昨日のコンサートは久しぶりにゆっくり家で休むことができました。 (Buổi hòa nhạc ngày hôm qua là lần đầu tiên sau một thời gian dài tôi có thể thư giãn ở nhà.)"
+  },
+  {
+    "word": "カラオケ",
+    "meaning": "hát karaoke",
+    "reading": "カラオケ",
+    "sinoVietnamese": "",
+    "example": "金曜日の仕事終わりに、職場の同期たちとカラオケへ行って大声で歌いました。 (Tối thứ Sáu tan sở, tôi cùng các bạn đồng nghiệp đi hát karaoke xả stress.)"
+  },
+  {
+    "word": "歌舞伎",
+    "meaning": "kịch Kabuki truyền thống Nhật Bản",
+    "reading": "かぶき",
+    "sinoVietnamese": "CA VŨ KĨ",
+    "example": "銀座の劇場で初めて伝統的な歌舞伎を鑑賞しました。(Lần đầu tiên tôi thưởng thức kịch Kabuki truyền thống ở nhà hát Ginza.)"
+  },
+  {
+    "word": "絵",
+    "meaning": "bức tranh, bức vẽ",
+    "reading": "え",
+    "sinoVietnamese": "HỘI",
+    "example": "美術館の展示室で、色鮮やかな水彩画の美しい風景絵を鑑賞しました。 (Trong phòng tranh bảo tàng, tôi ngắm nhìn bức tranh phong cảnh màu nước rực rỡ.)"
+  },
+  {
+    "word": "字",
+    "meaning": "chữ, chữ viết, nét chữ",
+    "reading": "じ",
+    "sinoVietnamese": "TỰ",
+    "example": "彼はとてもきれいで読みやすい字を書きます。(Anh ấy viết chữ rất đẹp và dễ đọc.)"
+  },
+  {
+    "word": "漢字",
+    "meaning": "chữ Hán, Hán tự",
+    "reading": "かんじ",
+    "sinoVietnamese": "HÁN TỰ",
+    "example": "毎日ノートに繰り返し書いて練習し、新しい漢字を確実に覚えています。 (Ngày ngày kiên trì tập viết vào vở, tôi ghi nhớ vững chắc các chữ Hán mới.)"
+  },
+  {
+    "word": "ひらがな",
+    "meaning": "ký tự hiragana",
+    "reading": "ひらがな",
+    "sinoVietnamese": "",
+    "example": "五十音表を見ながら、筆順に注意してひらがなを丁寧に練習しました。 (Vừa nhìn bảng 50 âm, tôi vừa chú ý thứ tự nét viết nắn nót bảng Hiragana.)"
+  },
+  {
+    "word": "かたかな",
+    "meaning": "ký tự katakana",
+    "reading": "かたかな",
+    "sinoVietnamese": "",
+    "example": "コーヒーやパソコンなど、外来語の単語をかたかなで正確に書きました。 (Những từ gốc ngoại lai như cà phê, máy tính tôi viết chuẩn xác bằng Katakana.)"
+  },
+  {
+    "word": "ローマ字",
+    "meaning": "bảng chữ cái la mã",
+    "reading": "ローマじ",
+    "sinoVietnamese": "TỰ",
+    "example": "パスポートの氏名欄に、自分の名前を正しいローマ字で記入しました。 (Trong ô họ tên của hộ chiếu, tôi điền tên mình bằng chữ cái La-tinh Romaji chuẩn.)"
+  },
+  {
+    "word": "細かいお金",
+    "meaning": "tiền lẻ",
+    "reading": "こまかいおかね",
+    "sinoVietnamese": "TẾ KIM",
+    "example": "バスの運賃を払うために細かいお金を用意しました。(Tôi chuẩn bị sẵn tiền lẻ để trả tiền vé xe buýt.)"
+  },
+  {
+    "word": "チケット",
+    "meaning": "tấm vé",
+    "reading": "チケット",
+    "sinoVietnamese": "",
+    "example": "大好きな劇団のミュージカル公演のチケットをインターネットで予約しました。 (Tôi đặt mua vé xem vở nhạc kịch của đoàn kịch yêu thích qua mạng.)"
+  },
+  {
+    "word": "時間",
+    "meaning": "thời gian",
+    "reading": "じかん",
+    "sinoVietnamese": "THỜI GIAN",
+    "example": "時間の澄んだ空を見上げると、爽やかな気持ちになります。 (Nhìn lên bầu trời trong trẻo của thời gian mang lại cho bạn cảm giác sảng khoái.)"
+  },
+  {
+    "word": "用事",
+    "meaning": "việc bận, công chuyện",
+    "reading": "ようじ",
+    "sinoVietnamese": "DỤNG SỰ",
+    "example": "役所で住民票を受け取る用事があったので、午前中に立ち寄りました。 (Vì có việc cần lấy giấy chứng nhận cư trú nên sáng nay tôi đã ghé qua ủy ban.)"
+  },
+  {
+    "word": "約束",
+    "meaning": "lời hẹn, cuộc hẹn",
+    "reading": "やくそく",
+    "sinoVietnamese": "ƯỚC THÚC",
+    "example": "使いやすい約束のおかげで、毎日の生活がとても快適になりました。 (Những lời hứa dễ sử dụng đã giúp cuộc sống hàng ngày của tôi dễ dàng hơn nhiều.)"
+  },
+  {
+    "word": "ご主人",
+    "meaning": "chồng (của người khác)",
+    "reading": "ごしゅじん",
+    "sinoVietnamese": "CHỦ NHÂN",
+    "example": "佐藤さんのご主人は大手商社で海外営業を担当されています。 (Chồng của chị Sato làm mảng kinh doanh quốc tế tại một tập đoàn thương mại lớn.)"
+  },
+  {
+    "word": "夫/ 主人",
+    "meaning": "chồng",
+    "reading": "おっと / しゅじん",
+    "sinoVietnamese": "PHU CHỦ NHÂN",
+    "example": "誕生日に夫/ 主人へ感謝の気持ちを込めて手紙を書きました。 (Tôi đã viết một lá thư cho chồng/chồng tôi vào ngày sinh nhật của anh ấy để bày tỏ lòng biết ơn của mình.)"
+  },
+  {
+    "word": "奥さん",
+    "meaning": "vợ",
+    "reading": "おくさん",
+    "sinoVietnamese": "ÁO",
+    "example": "田中さんの奥さんはとても明るくて優しい笑顔の方です。 (Vợ của anh Tanaka là một người phụ nữ rất vui vẻ và có nụ cười phúc hậu.)"
+  },
+  {
+    "word": "妻/ 家内",
+    "meaning": "vợ",
+    "reading": "つま / かない",
+    "sinoVietnamese": "THÊ GIA NỘI",
+    "example": "将来は妻/ 家内と一緒に海外旅行に行きたいと思っています。 (Trong tương lai, tôi muốn đi du lịch nước ngoài cùng vợ/chồng của mình.)"
+  },
+  {
+    "word": "子供",
+    "meaning": "trẻ con, con cái",
+    "reading": "こども",
+    "sinoVietnamese": "TỬ CUNG",
+    "example": "子供の笑顔を見ると、とても元気が出ます。 (Nhìn thấy nụ cười của trẻ em mang lại cho tôi nguồn năng lượng tuyệt vời.)"
+  },
+  {
+    "word": "よく (わかります）",
+    "meaning": "hiểu rất rõ, hiểu tường tận (phó từ chỉ mức độ)",
+    "reading": "よく (わかります）",
+    "sinoVietnamese": "",
+    "example": "先生が図を使って分かりやすく説明してくれたので、内容がよく分かりました。 (Nhờ thầy giáo dùng hình vẽ giải thích dễ hiểu nên tôi đã nắm rất rõ nội dung bài học.)"
+  },
+  {
+    "word": "だいがく",
+    "meaning": "trường đại học",
+    "reading": "だいがく",
+    "sinoVietnamese": "",
+    "example": "私は将来、日本の大学に進学して情報工学の専門知識を学びたいです。 (Trong tương lai, tôi muốn thi vào một trường đại học của Nhật Bản để học chuyên sâu về công nghệ thông tin.)"
+  },
+  {
+    "word": "少し",
+    "meaning": "một chút, một vài",
+    "reading": "すこし",
+    "sinoVietnamese": "THIỂU",
+    "example": "新しい少しを手に入れて、仕事の効率がぐんと上がりました。 (Tôi có được một vài điều mới và hiệu quả công việc của tôi đã được cải thiện rất nhiều.)"
+  },
+  {
+    "word": "全然～ない",
+    "meaning": "hoàn toàn không, không hề chút nào (luôn đi cùng thể phủ định)",
+    "reading": "ぜんぜん～ない",
+    "sinoVietnamese": "TOÀN NHIÊN",
+    "example": "昨夜はぐっすり熟睡できたので、今朝は全然疲れが残っていません。 (Tối qua tôi ngủ một giấc thật sâu nên sáng nay không hề cảm thấy mệt mỏi chút nào.)"
+  },
+  {
+    "word": "だいたい",
+    "meaning": "đại khái, hầu như, phần lớn",
+    "reading": "だいたい",
+    "sinoVietnamese": "",
+    "example": "先生の説明を聞いて、だいたいの内容は分かりました。(Nghe thầy giải thích, tôi đã hiểu được đại khái nội dung.)"
+  },
+  {
+    "word": "早く、速く",
+    "meaning": "sớm (早く: thời gian), nhanh (速く: tốc độ)",
+    "reading": "はやく",
+    "sinoVietnamese": "TẢO TỐC",
+    "example": "明日は早朝の飛行機に乗る予定なので、今夜は早くベッドに入ります。 (Vì ngày mai tôi có kế hoạch bay chuyến sáng sớm nên tối nay sẽ đi ngủ sớm.)"
+  },
+  {
+    "word": "どうして",
+    "meaning": "tại sao, vì lý do gì (từ để hỏi nguyên nhân)",
+    "reading": "どうして",
+    "sinoVietnamese": "",
+    "example": "どうして今朝の重要なチームミーティングに連絡もなく遅れてしまったのですか。 (Tại sao sáng nay bạn lại đi muộn buổi họp nhóm quan trọng mà không báo trước thế?)"
+  },
+  {
+    "word": "残念ですね",
+    "meaning": "tiếc thật nhỉ, đáng tiếc nhỉ",
+    "reading": "ざんねんですね",
+    "sinoVietnamese": "TÀN NIỆM",
+    "example": "「旅行に行けなくなりました」「それは残念ですね」。(\"Tôi không đi du lịch được rồi\" \"Thế thì tiếc thật nhỉ\".)"
+  },
+  {
+    "word": "もしもし",
+    "meaning": "a-lô (chào khi nghe điện thoại)",
+    "reading": "もしもし",
+    "sinoVietnamese": "",
+    "example": "電話に出て「もしもし、田中ですが」と名乗りました。(Bắt máy điện thoại, tôi nói: \"A-lô, tôi là Tanaka đây ạ\".)"
+  },
+  {
+    "word": "一緒に～いかがですか。",
+    "meaning": "bạn cùng làm ～ với tôi có được không? (lời rủ rê, mời mọc lịch sự)",
+    "reading": "いっしょに～いかがですか。",
+    "sinoVietnamese": "NHẤT TỰ",
+    "example": "美術館で印象派の特別展が開かれているのですが、午後に一緒に行きませんか。 (Ở bảo tàng mỹ thuật đang có triển lãm đặc biệt về trường phái ấn tượng, chiều nay bạn có muốn đi cùng tôi không?)"
+  },
+  {
+    "word": "～はちょっと…",
+    "meaning": "thì hơi kẹt, hơi khó (từ chối khéo)",
+    "reading": "～はちょっと",
+    "sinoVietnamese": "",
+    "example": "「今晩飲みに行きませんか」「すみません、今晩はちょっと都合が悪くて…」。(\"Tối nay đi uống không?\" \"Xin lỗi, tối nay tôi hơi kẹt bận chút...\".)"
+  },
+  {
+    "word": "だめですか。",
+    "meaning": "không được sao ạ? (hỏi lại khi bị từ chối hoặc muốn thương lượng)",
+    "reading": "だめですか。",
+    "sinoVietnamese": "",
+    "example": "「レポートの提出締め切りは厳守です。」「先生、明日まで待っていただくのはだめですか。」 (\"Hạn nộp báo cáo phải tuân thủ nghiêm ngặt.\" \"Thưa thầy, thư thả cho em đến ngày mai có được không ạ?\")"
+  },
+  {
+    "word": "また今度お願いします",
+    "meaning": "hẹn lần sau nhé, để lần khác nhé (từ chối khéo)",
+    "reading": "またこんどおねがいします",
+    "sinoVietnamese": "KIM ĐỘ NGUYỆN",
+    "example": "「食事に行きませんか」「あいにく予定がありまして、また今度お願いします」。(\"Đi ăn cùng không?\" \"Tiếc quá tôi có lịch rồi, hẹn lần sau nhé\".)"
+  }
+]
